@@ -1,9 +1,9 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-07T12:28:19.385995+00:00",
+  "updated_at": "2026-12-07T16:24:04.433558+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
-  "count": 63,
+  "count": 64,
   "entries": [
     {
       "rank": 1,
@@ -51,6 +51,17 @@
     },
     {
       "rank": 5,
+      "name": "Qwen3.8-Flash-Next UD-Q4_K_XL \u00b7 Stage-Walk Control",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 23.35,
+      "n": 40,
+      "pass_rate_pct": 85.0,
+      "escape_rate_pct": 85.0,
+      "perfect_25_pct": 80.0
+    },
+    {
+      "rank": 6,
       "name": "Qwen3.8-Flash-Next UD-Q4_K_XL \u00b7 Typed DAG Swarm",
       "category": "dag",
       "effort": "xhigh",
@@ -61,7 +72,7 @@
       "perfect_25_pct": 70.0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Gemini 4 Hydrogen",
       "category": "cloud",
       "effort": "high",
@@ -72,7 +83,7 @@
       "perfect_25_pct": 20.0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "GLM 5.4",
       "category": "cloud",
       "effort": "high",
@@ -83,7 +94,7 @@
       "perfect_25_pct": 47.5
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "DeepSeek V4.1 Flash 1017",
       "category": "cloud",
       "effort": "high",
@@ -94,7 +105,7 @@
       "perfect_25_pct": 33.3
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Qwen3.8-Flash-Next UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -103,17 +114,6 @@
       "pass_rate_pct": 62.5,
       "escape_rate_pct": 62.5,
       "perfect_25_pct": 17.5
-    },
-    {
-      "rank": 10,
-      "name": "GLM 5.3",
-      "category": "cloud",
-      "effort": "high",
-      "mean_score": 19.46,
-      "n": 13,
-      "pass_rate_pct": 61.5,
-      "escape_rate_pct": 53.8,
-      "perfect_25_pct": 0.0
     },
     {
       "rank": 11,
@@ -128,6 +128,17 @@
     },
     {
       "rank": 12,
+      "name": "GLM 5.3",
+      "category": "cloud",
+      "effort": "high",
+      "mean_score": 18.92,
+      "n": 25,
+      "pass_rate_pct": 52.0,
+      "escape_rate_pct": 48.0,
+      "perfect_25_pct": 4.0
+    },
+    {
+      "rank": 13,
       "name": "GLM 5.4",
       "category": "cloud",
       "effort": "default",
@@ -138,7 +149,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Meta Muse Wonder 1.0",
       "category": "cloud",
       "effort": "high",
@@ -149,7 +160,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Qwen3.8 27B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -160,7 +171,7 @@
       "perfect_25_pct": 2.7
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Cursor Composer 2.5",
       "category": "cloud",
       "effort": "high",
@@ -171,7 +182,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Claude Sonnet 5.5",
       "category": "cloud",
       "effort": "high",
@@ -182,7 +193,7 @@
       "perfect_25_pct": 2.5
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Qwen4-35B-A3B UD-IQ4_XS",
       "category": "local",
       "effort": "xhigh",
@@ -193,7 +204,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "GLM 5.3",
       "category": "cloud",
       "effort": "default",
@@ -204,7 +215,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Grok 4.6",
       "category": "cloud",
       "effort": "high",
@@ -215,7 +226,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Tinsel Alpha",
       "category": "cloud",
       "effort": "default",
@@ -226,7 +237,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Kimi K3",
       "category": "cloud",
       "effort": "high",
@@ -237,7 +248,7 @@
       "perfect_25_pct": 5.0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Qwen4-35B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -248,7 +259,7 @@
       "perfect_25_pct": 7.3
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Laguna S 2.1 UD-IQ1_M",
       "category": "local",
       "effort": "think off",
@@ -259,7 +270,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Laguna S 2.1 UD-Q2_K_XL",
       "category": "local",
       "effort": "think off",
@@ -270,7 +281,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Solar Mini 4.5",
       "category": "cloud",
       "effort": "default",
@@ -281,7 +292,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Claude Sonnet 5",
       "category": "cloud",
       "effort": "high",
@@ -292,7 +303,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Qwen3.8-Flash-Next UD-Q4_K_XL \u00b7 Ad-Hoc Swarm",
       "category": "adhoc",
       "effort": "default",
@@ -304,7 +315,7 @@
       "approx": true
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "GPT-6.1 Sol",
       "category": "cloud",
       "effort": "high",
@@ -315,7 +326,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "high",
@@ -326,7 +337,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "DeepSeek V4 Pro",
       "category": "cloud",
       "effort": "high",
@@ -337,7 +348,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "GPT-6.1 Sol",
       "category": "cloud",
       "effort": "low",
@@ -348,7 +359,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "Meta Muse Spark 1.3",
       "category": "cloud",
       "effort": "high",
@@ -359,7 +370,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "GLM 5.2",
       "category": "cloud",
       "effort": "default",
@@ -370,7 +381,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "low",
@@ -381,7 +392,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "GPT-6 Sol",
       "category": "cloud",
       "effort": "high",
@@ -392,7 +403,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "GPT-6.1 Terra",
       "category": "cloud",
       "effort": "high",
@@ -403,7 +414,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "MiMo v2.5",
       "category": "cloud",
       "effort": "default",
@@ -414,7 +425,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Claude Haiku 5.5",
       "category": "cloud",
       "effort": "high",
@@ -425,7 +436,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Grok 4.7",
       "category": "cloud",
       "effort": "high",
@@ -436,7 +447,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "GPT-5.6 Luna",
       "category": "cloud",
       "effort": "high",
@@ -447,7 +458,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "GPT-6 Luna",
       "category": "cloud",
       "effort": "high",
@@ -458,7 +469,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Qwen3.6 27B Static Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -469,7 +480,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Qwen3.6 27B UD-Q5_K_XL",
       "category": "local",
       "effort": "think off",
@@ -480,7 +491,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Qwen3.6 35B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -491,7 +502,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Qwopus3.8 27B Flash MTP Q5_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -502,7 +513,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Qwen3.6 27B UD-MTP Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -513,7 +524,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Qwen3.6 27B Static Q4_K_M",
       "category": "local",
       "effort": "think off",
@@ -524,7 +535,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Qwen3.6 27B UD-MTP Q4_K_XL",
       "category": "local",
       "effort": "think off",
@@ -535,7 +546,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Qwen3.6 27B UD-Q6_K_XL",
       "category": "local",
       "effort": "think off",
@@ -546,7 +557,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "Qwopus3.6 27B v2 Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -557,7 +568,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "GPT-5.6 Terra",
       "category": "cloud",
       "effort": "high",
@@ -568,7 +579,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "Qwopus3.6 27B v2 Q4_K_M",
       "category": "local",
       "effort": "think off",
@@ -579,7 +590,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "Qwopus3.6 35B-A3B Coder-MTP Q4_K_M",
       "category": "local",
       "effort": "think off",
@@ -590,7 +601,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "Qwopus3.6 35B-A3B Coder-MTP Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -601,7 +612,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "DeepSeek v4 Flash",
       "category": "cloud",
       "effort": "default",
@@ -612,7 +623,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "Ornstein 3.5 9B Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -623,7 +634,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "Gemma 4 26B-A4B UD-Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -634,7 +645,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "Ornstein 3.5 9B Q4_K_M",
       "category": "local",
       "effort": "think off",
@@ -645,7 +656,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "Nemotron 3 Nano 30B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -656,7 +667,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "Gemma 4 26B-A4B UD-Q4_K_M",
       "category": "local",
       "effort": "think off",
@@ -667,7 +678,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "Nemotron 3 Ultra",
       "category": "cloud",
       "effort": "default",
@@ -678,7 +689,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "Nemotron 3 Nano 30B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "think off",
@@ -689,7 +700,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "Laguna S 2.1",
       "category": "cloud",
       "effort": "default",

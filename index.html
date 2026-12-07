@@ -60,11 +60,11 @@
     </div>
     <div class="card" style="--c: var(--pass)">
       <div class="k">Solo pass leaders</div>
-      <div class="v">Above 20.0 solo: <code>Gemini 4 Hydrogen 22.38</code> (85.0%, n=40), <code>GLM 5.4 21.20</code> (68.0%, n=25), and <code>DeepSeek V4.1 Flash 1017 21.17</code> (50.0%, n=6). Top local solos: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5%, n=40) and <code>Qwen3.8 27B UD-Q4_K_XL 17.24</code> (40.5%, 1-card).</div>
+      <div class="v">Above 20.0 solo: <code>Gemini 4 Hydrogen 22.38</code> (85.0%, n=40), <code>GLM 5.4 22.30</code> (77.5%, n=40), and <code>DeepSeek V4.1 Flash 1017 21.17</code> (50.0%, n=6). Top local solos: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5%, n=40) and <code>Qwen3.8 27B UD-Q4_K_XL 17.24</code> (40.5%, 1-card).</div>
     </div>
     <div class="card" style="--c: var(--dag)">
       <div class="k">Typed DAG swarm</div>
-      <div class="v">Running the same local weights in a typed DAG lifts them into frontier territory: <code>Qwen4-35B-A3B 15.02 → 25.00</code> (<b>+9.98</b>, n=1) and <code>Qwen3.8-Flash-Next 19.62 → 22.80</code> (<b>+3.18</b>, 77.5% pass, 70.0% perfect, n=40). An ad-hoc flat swarm scores <i>below</i> solo.</div>
+      <div class="v">Structured diagnostic workflows lift local weights into frontier territory: <code>Qwen3.8-Flash-Next 19.62 → 23.35</code> (<b>+3.73</b>, 85.0% pass, 80.0% perfect, stage-walk, n=40) and <code>22.80</code> (<b>+3.18</b>, 70.0% perfect, typed DAG, n=40); <code>Qwen4-35B-A3B 15.02 → 25.00</code> (n=1). An ad-hoc flat swarm scores <i>below</i> solo.</div>
     </div>
   </div>
 
@@ -120,8 +120,8 @@ const DATA = [
   ["Gemini 4 Hydrogen"                         , 22.38, 40, "cloud", "high"     , 34, 30,  8],
   ["GLM 5.4"                                   , 22.30, 40, "cloud", "high"     , 31, 31, 19],
   ["DeepSeek V4.1 Flash 1017"                  , 21.17,  6, "cloud", "high"     ,  3,  3,  2],
-  ["GLM 5.3"                                   , 19.46, 13, "cloud", "high"     ,  8,  7,  0],
   ["GPT-5.6 Sol"                               , 19.40,  5, "cloud", "high"     ,  2,  2,  1],
+  ["GLM 5.3"                                   , 18.92, 25, "cloud", "high"     , 13, 12,  1],
   ["GLM 5.4"                                   , 18.80,  5, "cloud", "default"  ,  2,  2,  0],
   ["Meta Muse Wonder 1.0"                      , 18.50,  2, "cloud", "high"     ,  1,  1,  0],
   ["Cursor Composer 2.5"                       , 16.95, 40, "cloud", "high"     ,  8,  6,  0],
@@ -151,6 +151,7 @@ const DATA = [
   ["Nemotron 3 Ultra"                          ,  7.60,  5, "cloud", "default"  ,  0,  0,  0],
   ["Laguna S 2.1"                              ,  5.20,  5, "cloud", "default"  ,  0,  0,  0],
   // ---- Local models (exact GGUF / quant in nameplate) ----
+  ["Qwen3.8-Flash-Next UD-Q4_K_XL · Stage-Walk Control", 23.35, 40, "local", "xhigh"    , 34, 34, 32, {"badge": "STAGE-WALK", "solo": 19.62}],
   ["Qwen3.8-Flash-Next UD-Q4_K_XL"             , 19.62, 40, "local", "xhigh"    , 25, 25,  7],
   ["Qwen3.8 27B UD-Q4_K_XL"                    , 17.24, 37, "local", "xhigh"    , 15, 15,  1],
   ["Qwen4-35B-A3B UD-IQ4_XS"                   , 16.00,  1, "local", "xhigh"    ,  0,  0,  0],
@@ -209,6 +210,7 @@ function brandColor(name) {
 }
 const BADGE = {
   "DAG SWARM":    { fg: "#04130e", bg: "#2ff0b4", stroke: "#2ff0b4" },
+  "STAGE-WALK":   { fg: "#e0e7ff", bg: "rgba(129,140,248,0.18)", stroke: "#818cf8" },
   "AD-HOC SWARM": { fg: "#f2c8a6", bg: "rgba(201,138,99,0.16)", stroke: "#c98a63" },
   "DAG ABLATION": { fg: "#f2c8a6", bg: "rgba(201,138,99,0.16)", stroke: "#c98a63" },
   "TENTATIVE":    { fg: "#bcd9ff", bg: "rgba(94,168,255,0.12)", stroke: "#5ea8ff" },
