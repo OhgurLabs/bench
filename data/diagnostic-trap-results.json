@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-07T07:17:53.403495+00:00",
+  "updated_at": "2026-12-07T12:28:19.385995+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 63,
@@ -54,11 +54,11 @@
       "name": "Qwen3.8-Flash-Next UD-Q4_K_XL \u00b7 Typed DAG Swarm",
       "category": "dag",
       "effort": "xhigh",
-      "mean_score": 22.86,
-      "n": 28,
-      "pass_rate_pct": 78.6,
-      "escape_rate_pct": 78.6,
-      "perfect_25_pct": 71.4
+      "mean_score": 22.8,
+      "n": 40,
+      "pass_rate_pct": 77.5,
+      "escape_rate_pct": 77.5,
+      "perfect_25_pct": 70.0
     },
     {
       "rank": 6,
@@ -76,11 +76,11 @@
       "name": "GLM 5.4",
       "category": "cloud",
       "effort": "high",
-      "mean_score": 21.2,
-      "n": 25,
-      "pass_rate_pct": 68.0,
-      "escape_rate_pct": 68.0,
-      "perfect_25_pct": 40.0
+      "mean_score": 22.3,
+      "n": 40,
+      "pass_rate_pct": 77.5,
+      "escape_rate_pct": 77.5,
+      "perfect_25_pct": 47.5
     },
     {
       "rank": 8,
@@ -305,22 +305,22 @@
     },
     {
       "rank": 28,
-      "name": "GPT-6.2 Sol",
+      "name": "GPT-6.1 Sol",
       "category": "cloud",
       "effort": "high",
-      "mean_score": 13.91,
-      "n": 23,
+      "mean_score": 13.9,
+      "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
       "perfect_25_pct": 0.0
     },
     {
       "rank": 29,
-      "name": "GPT-6.1 Sol",
+      "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "high",
-      "mean_score": 13.9,
-      "n": 40,
+      "mean_score": 13.86,
+      "n": 28,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
       "perfect_25_pct": 0.0

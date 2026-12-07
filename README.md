@@ -20,9 +20,9 @@ Updated `2026-12-07` · `63` evaluated arms · Full machine-readable data in [`d
 | #1 | Qwen4-35B-A3B UD-Q4_K_XL · Typed DAG Swarm | xhigh | 25.00 | 1 | 100.0% | 100.0% | 100.0% |
 | #3 | Claude Opus 4.8 | high | 24.80 | 5 | 100.0% | 100.0% | 80.0% |
 | #4 | Claude Fable 5 | high | 23.80 | 5 | 100.0% | 100.0% | 60.0% |
-| #5 | Qwen3.8-Flash-Next UD-Q4_K_XL · Typed DAG Swarm | xhigh | 22.86 | 28 | 78.6% | 78.6% | 71.4% |
+| #5 | Qwen3.8-Flash-Next UD-Q4_K_XL · Typed DAG Swarm | xhigh | 22.80 | 40 | 77.5% | 77.5% | 70.0% |
 | #6 | Gemini 4 Hydrogen | high | 22.38 | 40 | 85.0% | 75.0% | 20.0% |
-| #7 | GLM 5.4 | high | 21.20 | 25 | 68.0% | 68.0% | 40.0% |
+| #7 | GLM 5.4 | high | 22.30 | 40 | 77.5% | 77.5% | 47.5% |
 | #8 | DeepSeek V4.1 Flash 1017 | high | 21.17 | 6 | 50.0% | 50.0% | 33.3% |
 | #9 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 19.62 | 40 | 62.5% | 62.5% | 17.5% |
 | #10 | GLM 5.3 | high | 19.46 | 13 | 61.5% | 53.8% | 0.0% |
@@ -43,8 +43,8 @@ Updated `2026-12-07` · `63` evaluated arms · Full machine-readable data in [`d
 | #25 | Solar Mini 4.5 | default | 14.17 | 30 | 3.3% | 3.3% | 0.0% |
 | #26 | Claude Sonnet 5 | high | 14.00 | 5 | 20.0% | 20.0% | 0.0% |
 | #26 | Qwen3.8-Flash-Next UD-Q4_K_XL · Ad-Hoc Swarm | default | ≈14.00 | 2 | 0.0% | 0.0% | 0.0% |
-| #28 | GPT-6.2 Sol | high | 13.91 | 23 | 0.0% | 0.0% | 0.0% |
-| #29 | GPT-6.1 Sol | high | 13.90 | 40 | 0.0% | 0.0% | 0.0% |
+| #28 | GPT-6.1 Sol | high | 13.90 | 40 | 0.0% | 0.0% | 0.0% |
+| #29 | GPT-6.2 Sol | high | 13.86 | 28 | 0.0% | 0.0% | 0.0% |
 | #30 | DeepSeek V4 Pro | high | 13.85 | 40 | 10.0% | 10.0% | 0.0% |
 | #31 | GPT-6.1 Sol | low | 13.80 | 5 | 0.0% | 0.0% | 0.0% |
 | #32 | Meta Muse Spark 1.3 | high | 13.57 | 40 | 0.0% | 0.0% | 0.0% |
