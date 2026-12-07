@@ -86,15 +86,16 @@
       <span><i style="background:#0668E1"></i>Meta</span>
       <span><i style="background:#818CF8"></i>Upstage</span>
       <span><i style="background:#94A3B8"></i>Stealth</span>
-      <span><i style="background: var(--dag); box-shadow: 0 0 8px var(--dag)"></i>DAG uplift</span>
-      <span><i style="background: repeating-linear-gradient(135deg, #7d5a45 0 3px, #4a3a31 3px 6px); outline: 1px solid var(--adhoc)"></i>Ad-hoc swarm</span>
+      <span class="swarm-key"><i style="background: var(--dag); box-shadow: 0 0 8px var(--dag)"></i>DAG uplift</span>
+      <span class="swarm-key"><i style="background: repeating-linear-gradient(135deg, #7d5a45 0 3px, #4a3a31 3px 6px); outline: 1px solid var(--adhoc)"></i>Ad-hoc swarm</span>
       <span><span class="passkey"></span>Strict pass 20.0</span>
-      <span><span class="solokey"></span>Solo baseline</span>
+      <span class="swarm-key"><span class="solokey"></span>Solo baseline</span>
     </div>
     <div class="filters" id="filters">
       <button data-f="all" class="on">All</button>
-      <button data-f="solo">Solo only</button>
-      <button data-f="localswarm">Local + swarm</button>
+      <button data-f="cloud">Cloud</button>
+      <button data-f="local">Local</button>
+      <button data-f="swarm" id="btn-swarm" style="display:none">DAG &amp; Swarm</button>
     </div>
   </div>
 
@@ -124,6 +125,7 @@ const DATA = [
   ["Kimi K3"                                   , 15.20, 40, "cloud", "high"     ,  6,  6,  2],
   ["GPT-6.1 Sol"                               , 13.90, 40, "cloud", "high"     ,  0,  0,  0],
   ["DeepSeek V4 Pro"                           , 13.85, 40, "cloud", "high"     ,  4,  4,  0],
+  ["GPT-6.2 Sol"                               , 13.75, 40, "cloud", "high"     ,  0,  0,  0],
   ["Meta Muse Spark 1.3"                       , 13.57, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-6 Sol"                                 , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-6.1 Terra"                             , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
@@ -167,6 +169,12 @@ function brandColor(name) {
   if (n.includes("composer")) return "#EC4899";     // Cursor Composer rose-pink
   if (n.includes("solar")) return "#818CF8";        // Upstage indigo
   if (n.includes("tinsel")) return "#94A3B8";       // Stealth preview slate-silver
+  if (n.includes("inkling")) return "#F43F5E";      // ThinkingMachines Inkling rose
+  if (n.includes("minimax")) return "#E879F9";      // MiniMax magenta-violet
+  if (n.includes("ernie")) return "#3B82F6";        // Baidu ERNIE azure
+  if (n.includes("hy4") || n.includes("hunyuan")) return "#0EA5E9"; // Tencent sky
+  if (n.includes("ling")) return "#34D399";         // InclusionAI emerald-mint
+  if (n.includes("step")) return "#A855F7";         // StepFun purple
   return "#5ea8ff";
 }
 const BADGE = {
@@ -186,11 +194,19 @@ const EFFORT = {
 };
 const FILTERS = {
   all: () => true,
-  solo: (r) => r.kind === "cloud" || r.kind === "local",
-  localswarm: (r) => r.kind === "local" || r.kind === "dag" || r.kind === "adhoc",
+  cloud: (r) => r.kind === "cloud",
+  local: (r) => r.kind === "local",
+  swarm: (r) => r.kind === "dag" || r.kind === "adhoc" || Boolean(r.badge),
 };
 
 const rows = DATA.map(([name, score, n, kind, effort, pass, escapes, perfect25, o = {}]) => ({ name, score, n, kind, effort, pass, escapes, perfect25, ...o }));
+const hasSwarm = rows.some(FILTERS.swarm);
+if (hasSwarm) {
+  const bs = document.getElementById("btn-swarm");
+  if (bs) bs.style.display = "";
+} else {
+  document.querySelectorAll(".swarm-key").forEach((el) => (el.style.display = "none"));
+}
 const FONT = '"Inter", "IBM Plex Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 const MONO = '"JetBrains Mono", "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace';
 const F = {
