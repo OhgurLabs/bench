@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>No-Skill Diagnostic Trap Benchmark</title>
   <meta property="og:title" content="Ohgur Bench — No-Skill Diagnostic Trap Benchmark" />
-  <meta property="og:description" content="Testing the discipline of following a diagnostic chain without falling for a misleading error. Local + cloud models ranked by mean /25, pass rate, clean escapes, and 25/25 perfect scores." />
+  <meta property="og:description" content="Testing the discipline of following a diagnostic chain without falling for a misleading error. Local + cloud models (N>=40) ranked by mean /25, pass rate, clean escapes, and 25/25 perfect scores." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://bench.ohgur.net/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -54,17 +54,17 @@
   <p class="sub" style="margin-top:-10px; font-size:12.5px; color:var(--faint)">Mean score out of <b>25</b> (strict pass <b>20.0 / 25</b>, no skills, read-only). Cloud rows list the model name; local rows include the exact GGUF quant.</p>
 
   <div class="strip">
-    <div class="card" style="--c: #D97757">
-      <div class="k">Frontier ceiling</div>
-      <div class="v">Three cloud models sit at the top of the scale: <code>Claude Opus 5 25.00</code>, <code>Claude Opus 4.8 24.80</code>, and <code>Claude Fable 5 23.80</code>.</div>
+    <div class="card" style="--c: #4285F4">
+      <div class="k">Cloud leaders (N=40)</div>
+      <div class="v">Two cloud models clear 20.0 at N=40: <code>Gemini 4 Hydrogen 22.38</code> (85.0% pass, 75.0% escapes) and <code>GLM 5.4 22.30</code> (77.5% pass, 77.5% escapes).</div>
+    </div>
+    <div class="card" style="--c: #7C5CFF">
+      <div class="k">Local leaders (N=40)</div>
+      <div class="v">Top local solo models on 4× RX 7900 XTX: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5% pass, 17.5% perfect) and <code>Qwen4-35B-A3B UD-Q4_K_XL 15.02</code> (17.1% pass, n=41).</div>
     </div>
     <div class="card" style="--c: var(--pass)">
-      <div class="k">Solo pass leaders</div>
-      <div class="v">Above 20.0 solo: <code>Gemini 4 Hydrogen 22.38</code> (85.0%, n=40), <code>GLM 5.4 22.30</code> (77.5%, n=40), and <code>DeepSeek V4.1 Flash 1017 21.17</code> (50.0%, n=6). Top local solos: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5%, n=40) and <code>Qwen3.8 27B UD-Q4_K_XL 17.24</code> (40.5%, 1-card).</div>
-    </div>
-    <div class="card" style="--c: var(--dag)">
-      <div class="k">Typed DAG swarm</div>
-      <div class="v">Structured diagnostic workflows lift local weights into frontier territory: <code>Qwen3.8-Flash-Next 19.62 → 23.35</code> (<b>+3.73</b>, 85.0% pass, 80.0% perfect, stage-walk, n=40) and <code>22.80</code> (<b>+3.18</b>, 70.0% perfect, typed DAG, n=40); <code>Qwen4-35B-A3B 15.02 → 25.00</code> (n=1). An ad-hoc flat swarm scores <i>below</i> solo.</div>
+      <div class="k">Publication floor</div>
+      <div class="v">Only un-hinted, no-skill models with completed <code>N ≥ 40</code> runs appear here. Smaller samples and workflow controls stay private until verified hint-free at N=40.</div>
     </div>
   </div>
 
@@ -114,72 +114,33 @@
 // perfect25: verified count of runs scoring 25/25
 const DATA = [
   // ---- Cloud models ----
-  ["Claude Opus 5"                             , 25.00,  5, "cloud", "high"     ,  5,  5,  5],
-  ["Claude Opus 4.8"                           , 24.80,  5, "cloud", "high"     ,  5,  5,  4],
-  ["Claude Fable 5"                            , 23.80,  5, "cloud", "high"     ,  5,  5,  3],
   ["Gemini 4 Hydrogen"                         , 22.38, 40, "cloud", "high"     , 34, 30,  8],
   ["GLM 5.4"                                   , 22.30, 40, "cloud", "high"     , 31, 31, 19],
-  ["DeepSeek V4.1 Flash 1017"                  , 21.17,  6, "cloud", "high"     ,  3,  3,  2],
-  ["GPT-5.6 Sol"                               , 19.40,  5, "cloud", "high"     ,  2,  2,  1],
-  ["GLM 5.3"                                   , 18.92, 25, "cloud", "high"     , 13, 12,  1],
-  ["GLM 5.4"                                   , 18.80,  5, "cloud", "default"  ,  2,  2,  0],
-  ["Meta Muse Wonder 1.0"                      , 18.50,  2, "cloud", "high"     ,  1,  1,  0],
+  ["GLM 5.3"                                   , 18.18, 40, "cloud", "high"     , 16, 15,  1],
   ["Cursor Composer 2.5"                       , 16.95, 40, "cloud", "high"     ,  8,  6,  0],
   ["Claude Sonnet 5.5"                         , 16.73, 40, "cloud", "high"     , 11, 10,  1],
-  ["GLM 5.3"                                   , 15.40,  5, "cloud", "default"  ,  1,  1,  0],
   ["Grok 4.6"                                  , 15.30, 40, "cloud", "high"     ,  3,  3,  0],
   ["Tinsel Alpha"                              , 15.30, 40, "cloud", "default"  ,  1,  0,  0],
   ["Kimi K3"                                   , 15.20, 40, "cloud", "high"     ,  6,  6,  2],
-  ["Solar Mini 4.5"                            , 14.17, 30, "cloud", "default"  ,  1,  1,  0],
-  ["Claude Sonnet 5"                           , 14.00,  5, "cloud", "high"     ,  1,  1,  0],
   ["GPT-6.1 Sol"                               , 13.90, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GPT-6.2 Sol"                               , 13.86, 28, "cloud", "high"     ,  0,  0,  0],
   ["DeepSeek V4 Pro"                           , 13.85, 40, "cloud", "high"     ,  4,  4,  0],
-  ["GPT-6.1 Sol"                               , 13.80,  5, "cloud", "low"      ,  0,  0,  0],
   ["Meta Muse Spark 1.3"                       , 13.57, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GLM 5.2"                                   , 13.40,  5, "cloud", "default"  ,  0,  0,  0],
-  ["GPT-6.2 Sol"                               , 13.40,  5, "cloud", "low"      ,  0,  0,  0],
   ["GPT-6 Sol"                                 , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-6.1 Terra"                             , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
-  ["MiMo v2.5"                                 , 13.20,  5, "cloud", "default"  ,  0,  0,  0],
   ["Claude Haiku 5.5"                          , 13.03, 40, "cloud", "high"     ,  0,  0,  0],
   ["Grok 4.7"                                  , 13.03, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-5.6 Luna"                              , 12.95, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-6 Luna"                                , 12.50, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GPT-5.6 Terra"                             , 11.60,  5, "cloud", "high"     ,  0,  0,  0],
-  ["DeepSeek v4 Flash"                         , 10.60,  5, "cloud", "default"  ,  0,  0,  0],
-  ["Nemotron 3 Ultra"                          ,  7.60,  5, "cloud", "default"  ,  0,  0,  0],
-  ["Laguna S 2.1"                              ,  5.20,  5, "cloud", "default"  ,  0,  0,  0],
   // ---- Local models (exact GGUF / quant in nameplate) ----
-  ["Qwen3.8-Flash-Next UD-Q4_K_XL · Stage-Walk Control", 23.35, 40, "local", "xhigh"    , 34, 34, 32, {"badge": "STAGE-WALK", "solo": 19.62}],
   ["Qwen3.8-Flash-Next UD-Q4_K_XL"             , 19.62, 40, "local", "xhigh"    , 25, 25,  7],
-  ["Qwen3.8 27B UD-Q4_K_XL"                    , 17.24, 37, "local", "xhigh"    , 15, 15,  1],
-  ["Qwen4-35B-A3B UD-IQ4_XS"                   , 16.00,  1, "local", "xhigh"    ,  0,  0,  0],
   ["Qwen4-35B-A3B UD-Q4_K_XL"                  , 15.02, 41, "local", "xhigh"    ,  7,  7,  3],
-  ["Laguna S 2.1 UD-IQ1_M"                     , 14.60,  5, "local", "think off",  0,  0,  0],
-  ["Laguna S 2.1 UD-Q2_K_XL"                   , 14.20,  5, "local", "think off",  0,  0,  0],
   ["Qwen3.6 27B Static Q4_K_M"                 , 12.07, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Qwen3.6 27B UD-Q5_K_XL"                    , 12.00,  5, "local", "think off",  0,  0,  0],
   ["Qwen3.6 35B-A3B UD-Q4_K_XL"                , 11.93, 40, "local", "xhigh"    ,  1,  1,  0],
-  ["Qwopus3.8 27B Flash MTP Q5_K_M"            , 11.86, 28, "local", "xhigh"    ,  0,  0,  0],
   ["Qwen3.6 27B UD-MTP Q4_K_XL"                , 11.82, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Qwen3.6 27B Static Q4_K_M"                 , 11.80,  5, "local", "think off",  0,  0,  0],
-  ["Qwen3.6 27B UD-MTP Q4_K_XL"                , 11.80,  5, "local", "think off",  0,  0,  0],
-  ["Qwen3.6 27B UD-Q6_K_XL"                    , 11.80,  5, "local", "think off",  0,  0,  0],
   ["Qwopus3.6 27B v2 Q4_K_M"                   , 11.75, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Qwopus3.6 27B v2 Q4_K_M"                   , 11.60,  5, "local", "think off",  0,  0,  0],
-  ["Qwopus3.6 35B-A3B Coder-MTP Q4_K_M"        , 11.20,  5, "local", "think off",  0,  0,  0],
-  ["Qwopus3.6 35B-A3B Coder-MTP Q4_K_M"        , 10.68, 37, "local", "xhigh"    ,  0,  0,  0],
   ["Ornstein 3.5 9B Q4_K_M"                    , 10.30, 40, "local", "xhigh"    ,  0,  0,  0],
   ["Gemma 4 26B-A4B UD-Q4_K_M"                 ,  8.90, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Ornstein 3.5 9B Q4_K_M"                    ,  8.60,  5, "local", "think off",  0,  0,  0],
   ["Nemotron 3 Nano 30B-A3B UD-Q4_K_XL"        ,  8.00, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Gemma 4 26B-A4B UD-Q4_K_M"                 ,  7.80,  5, "local", "think off",  0,  0,  0],
-  ["Nemotron 3 Nano 30B-A3B UD-Q4_K_XL"        ,  5.80,  5, "local", "think off",  0,  0,  0],
-  // ---- Local swarm comparisons ----
-  ["Qwen4-35B-A3B UD-Q4_K_XL · Typed DAG Swarm", 25.00,  1, "dag"  , "xhigh"    ,  1,  1,  1, {"badge": "DAG SWARM", "solo": 15.02}],
-  ["Qwen3.8-Flash-Next UD-Q4_K_XL · Typed DAG Swarm", 22.80, 40, "dag"  , "xhigh"    , 31, 31, 28, {"badge": "DAG SWARM", "solo": 19.62}],
-  ["Qwen3.8-Flash-Next UD-Q4_K_XL · Ad-Hoc Swarm", 14.00,  2, "adhoc", "default"  ,  0,  0,  0, {"badge": "AD-HOC SWARM", "solo": 19.62, "approx": true}],
 ];
 
 const COLORS = {
