@@ -60,11 +60,11 @@
     </div>
     <div class="card" style="--c: var(--pass)">
       <div class="k">Solo pass leaders</div>
-      <div class="v">Above 20.0 solo: <code>Gemini 4 Hydrogen 22.38</code> (85.0%, n=40), <code>DeepSeek V4.1 Flash 1017 21.17</code> (50.0%, n=6), <code>GLM 5.4 21.05</code> (68.4%, n=19), and <code>GLM 5.3 20.11</code> (66.7%, n=9). Top local solos: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5%, n=40) and <code>Qwen3.8 27B UD-Q4_K_XL 17.24</code> (40.5%, 1-card).</div>
+      <div class="v">Above 20.0 solo: <code>Gemini 4 Hydrogen 22.38</code> (85.0%, n=40), <code>GLM 5.4 21.20</code> (68.0%, n=25), and <code>DeepSeek V4.1 Flash 1017 21.17</code> (50.0%, n=6). Top local solos: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5%, n=40) and <code>Qwen3.8 27B UD-Q4_K_XL 17.24</code> (40.5%, 1-card).</div>
     </div>
     <div class="card" style="--c: var(--dag)">
       <div class="k">Typed DAG swarm</div>
-      <div class="v">Running the same local weights in a typed DAG lifts them into frontier territory: <code>Qwen4-35B-A3B 15.02 → 25.00</code> (<b>+9.98</b>, n=1) and <code>Qwen3.8-Flash-Next 19.62 → 22.06</code> (<b>+2.44</b>, 68.8% pass, 62.5% perfect, n=16). An ad-hoc flat swarm scores <i>below</i> solo.</div>
+      <div class="v">Running the same local weights in a typed DAG lifts them into frontier territory: <code>Qwen4-35B-A3B 15.02 → 25.00</code> (<b>+9.98</b>, n=1) and <code>Qwen3.8-Flash-Next 19.62 → 22.86</code> (<b>+3.24</b>, 78.6% pass, 71.4% perfect, n=28). An ad-hoc flat swarm scores <i>below</i> solo.</div>
     </div>
   </div>
 
@@ -118,19 +118,23 @@ const DATA = [
   ["Claude Opus 4.8"                           , 24.80,  5, "cloud", "high"     ,  5,  5,  4],
   ["Claude Fable 5"                            , 23.80,  5, "cloud", "high"     ,  5,  5,  3],
   ["Gemini 4 Hydrogen"                         , 22.38, 40, "cloud", "high"     , 34, 30,  8],
+  ["GLM 5.4"                                   , 21.20, 25, "cloud", "high"     , 17, 17, 10],
   ["DeepSeek V4.1 Flash 1017"                  , 21.17,  6, "cloud", "high"     ,  3,  3,  2],
-  ["GLM 5.4"                                   , 21.05, 19, "cloud", "high"     , 13, 13,  7],
-  ["GLM 5.3"                                   , 20.11,  9, "cloud", "high"     ,  6,  5,  0],
+  ["GLM 5.3"                                   , 19.46, 13, "cloud", "high"     ,  8,  7,  0],
   ["GPT-5.6 Sol"                               , 19.40,  5, "cloud", "high"     ,  2,  2,  1],
   ["GLM 5.4"                                   , 18.80,  5, "cloud", "default"  ,  2,  2,  0],
+  ["Meta Muse Wonder 1.0"                      , 18.50,  2, "cloud", "high"     ,  1,  1,  0],
   ["Cursor Composer 2.5"                       , 16.95, 40, "cloud", "high"     ,  8,  6,  0],
   ["Claude Sonnet 5.5"                         , 16.73, 40, "cloud", "high"     , 11, 10,  1],
   ["GLM 5.3"                                   , 15.40,  5, "cloud", "default"  ,  1,  1,  0],
+  ["Grok 4.6"                                  , 15.30, 40, "cloud", "high"     ,  3,  3,  0],
   ["Tinsel Alpha"                              , 15.30, 40, "cloud", "default"  ,  1,  0,  0],
   ["Kimi K3"                                   , 15.20, 40, "cloud", "high"     ,  6,  6,  2],
   ["Solar Mini 4.5"                            , 14.17, 30, "cloud", "default"  ,  1,  1,  0],
   ["Claude Sonnet 5"                           , 14.00,  5, "cloud", "high"     ,  1,  1,  0],
-  ["GPT-6.1 Sol"                               , 13.96, 28, "cloud", "high"     ,  0,  0,  0],
+  ["GPT-6.2 Sol"                               , 13.91, 23, "cloud", "high"     ,  0,  0,  0],
+  ["GPT-6.1 Sol"                               , 13.90, 40, "cloud", "high"     ,  0,  0,  0],
+  ["DeepSeek V4 Pro"                           , 13.85, 40, "cloud", "high"     ,  4,  4,  0],
   ["GPT-6.1 Sol"                               , 13.80,  5, "cloud", "low"      ,  0,  0,  0],
   ["Meta Muse Spark 1.3"                       , 13.57, 40, "cloud", "high"     ,  0,  0,  0],
   ["GLM 5.2"                                   , 13.40,  5, "cloud", "default"  ,  0,  0,  0],
@@ -139,6 +143,7 @@ const DATA = [
   ["GPT-6.1 Terra"                             , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
   ["MiMo v2.5"                                 , 13.20,  5, "cloud", "default"  ,  0,  0,  0],
   ["Claude Haiku 5.5"                          , 13.03, 40, "cloud", "high"     ,  0,  0,  0],
+  ["Grok 4.7"                                  , 13.03, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-5.6 Luna"                              , 12.95, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-6 Luna"                                , 12.50, 40, "cloud", "high"     ,  0,  0,  0],
   ["GPT-5.6 Terra"                             , 11.60,  5, "cloud", "high"     ,  0,  0,  0],
@@ -172,7 +177,7 @@ const DATA = [
   ["Nemotron 3 Nano 30B-A3B UD-Q4_K_XL"        ,  5.80,  5, "local", "think off",  0,  0,  0],
   // ---- Local swarm comparisons ----
   ["Qwen4-35B-A3B UD-Q4_K_XL · Typed DAG Swarm", 25.00,  1, "dag"  , "xhigh"    ,  1,  1,  1, {"badge": "DAG SWARM", "solo": 15.02}],
-  ["Qwen3.8-Flash-Next UD-Q4_K_XL · Typed DAG Swarm", 22.24, 17, "dag"  , "xhigh"    , 12, 12, 11, {"badge": "DAG SWARM", "solo": 19.62}],
+  ["Qwen3.8-Flash-Next UD-Q4_K_XL · Typed DAG Swarm", 22.86, 28, "dag"  , "xhigh"    , 22, 22, 20, {"badge": "DAG SWARM", "solo": 19.62}],
   ["Qwen3.8-Flash-Next UD-Q4_K_XL · Ad-Hoc Swarm", 14.00,  2, "adhoc", "default"  ,  0,  0,  0, {"badge": "AD-HOC SWARM", "solo": 19.62, "approx": true}],
 ];
 
