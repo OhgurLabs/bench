@@ -1,9 +1,9 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-07T21:05:19.749485+00:00",
+  "updated_at": "2026-12-08T03:27:34.099216+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
-  "count": 27,
+  "count": 28,
   "entries": [
     {
       "rank": 1,
@@ -117,6 +117,17 @@
     },
     {
       "rank": 11,
+      "name": "Solar Mini 4.5",
+      "category": "cloud",
+      "effort": "default",
+      "mean_score": 14.0,
+      "n": 40,
+      "pass_rate_pct": 2.5,
+      "escape_rate_pct": 2.5,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 12,
       "name": "GPT-6.1 Sol",
       "category": "cloud",
       "effort": "high",
@@ -127,7 +138,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "DeepSeek V4 Pro",
       "category": "cloud",
       "effort": "high",
@@ -138,7 +149,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "high",
@@ -149,7 +160,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Meta Muse Spark 1.3",
       "category": "cloud",
       "effort": "high",
@@ -160,7 +171,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "GPT-6 Sol",
       "category": "cloud",
       "effort": "high",
@@ -171,7 +182,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "GPT-6.1 Terra",
       "category": "cloud",
       "effort": "high",
@@ -182,7 +193,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Claude Haiku 5.5",
       "category": "cloud",
       "effort": "high",
@@ -193,7 +204,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Grok 4.7",
       "category": "cloud",
       "effort": "high",
@@ -204,7 +215,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "GPT-5.6 Luna",
       "category": "cloud",
       "effort": "high",
@@ -215,7 +226,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "GPT-6 Luna",
       "category": "cloud",
       "effort": "high",
@@ -226,7 +237,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Qwen3.6 27B Static Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -237,7 +248,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Qwen3.6 35B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -248,7 +259,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Qwen3.6 27B UD-MTP Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -259,7 +270,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Qwopus3.6 27B v2 Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -270,7 +281,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Ornstein 3.5 9B Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -281,7 +292,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Gemma 4 26B-A4B UD-Q4_K_M",
       "category": "local",
       "effort": "xhigh",
@@ -292,7 +303,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Nemotron 3 Nano 30B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
