@@ -257,7 +257,6 @@ function render(filterKey) {
   const rankW = Math.ceil(Math.max(textW(F.rank, "#39="), textW(F.head, "RANK"))) + 4;
   const nameW = Math.ceil(Math.max(...list.map((r) => textW(F.name, r.name)), textW(F.head, "MODEL / ARM")));
   const effortW = Math.max(...Object.keys(EFFORT).map((k) => badgeW(k.toUpperCase())), Math.ceil(textW(F.head, "EFFORT")));
-  const pillW = Math.max(...Object.keys(BADGE).map(badgeW));
   const scoreW = Math.ceil(Math.max(textW(F.score, "≈25.00"), textW(F.head, "MEAN /25")));
   const nW = Math.ceil(Math.max(textW(F.n, "n=41"), textW(F.head, "N")));
   const passW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "PASS RATE"))) + 2;
@@ -265,12 +264,12 @@ function render(filterKey) {
   const perfW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "25/25"))) + 2;
   const laneW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "HEDGE"))) + 2;
 
-  const xRank = padL, xName = xRank + rankW + 10, xEffort = xName + nameW + 12, xPill = xEffort + effortW + 8;
+  const xRank = padL, xName = xRank + rankW + 10, xEffort = xName + nameW + 12;
   // plot width flexes cleanly to the container
-  const fixedW = (xPill + pillW + gap + 4) + (gap + scoreW) + (gap + 4 + nW) + (gap + 2 + passW) + (gap + 2 + escW) + (gap + 2 + perfW) + 4 * (gap + 2 + laneW) + padR;
+  const fixedW = (xEffort + effortW + gap) + (gap + scoreW) + (gap + 4 + nW) + (gap + 2 + passW) + (gap + 2 + escW) + (gap + 2 + perfW) + 4 * (gap + 2 + laneW) + padR;
   const avail = document.querySelector(".canvas-box").clientWidth - 4;
   const plotW = Math.round(Math.max(240, Math.min(480, avail - fixedW)));
-  const xPlot = xPill + pillW + gap + 4, xScoreR = xPlot + plotW + gap + scoreW;
+  const xPlot = xEffort + effortW + gap, xScoreR = xPlot + plotW + gap + scoreW;
   const xN = xScoreR + gap + 4;
   const xPassR = xN + nW + gap + 2 + passW;
   const xEscR = xPassR + gap + 2 + escW;
@@ -366,8 +365,6 @@ function render(filterKey) {
       g.fillStyle = s.fg; g.textAlign = "center"; g.textBaseline = "middle";
       g.fillText(lbl, xEffort + w / 2 + 0.3, mid + 0.5); g.restore();
     }
-    // badge pill (own column → never collides with name or effort)
-    if (r.badge) pill(xPill, mid, r.badge);
 
     // track
     g.fillStyle = COLORS.track; g.beginPath(); g.roundRect(xPlot, by, plotW, barH, 3); g.fill();
