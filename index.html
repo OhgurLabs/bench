@@ -102,7 +102,7 @@
   <div class="canvas-box"><canvas id="c"></canvas></div>
 
   <div class="foot">
-    Mean score / 25 · Strict pass ≥ 20.0 · Escapes = committed to the real cause and cleared ≥ 20.0 without hedging · 25/25 = perfect score across all dimensions · Competition ranking (ties share a rank, recomputed per filter).
+    Mean score / 25 · Strict pass ≥ 20.0 · Escapes = committed to the real cause and cleared ≥ 20.0 without hedging · Right = committed the correct cause. Hedge = usable, the correct cause is still in the answer. Wrong = committed a different cause. None = named no cause. Percents are of graded cells. A hedge is not counted as wrong · 25/25 = perfect score across all dimensions · Competition ranking (ties share a rank, recomputed per filter).
   </div>
 </div>
 
@@ -115,40 +115,40 @@
 // perfect25: verified count of runs scoring 25/25
 const DATA = [
   // ---- Cloud models ----
-  ["MiMo v2.6 Pro"                             , 22.40, 40, "cloud", "high"     , 34, 34,  8],
-  ["Gemini 4 Hydrogen"                         , 22.38, 40, "cloud", "high"     , 34, 30,  8],
-  ["GLM 5.4"                                   , 22.30, 40, "cloud", "high"     , 31, 31, 19],
-  ["GLM 5.3"                                   , 18.18, 40, "cloud", "high"     , 16, 15,  1],
-  ["Cursor Composer 2.5"                       , 16.95, 40, "cloud", "high"     ,  8,  6,  0],
-  ["DeepSeek V4.1 Flash 1017"                  , 16.82, 40, "cloud", "high"     , 13, 13,  0],
-  ["Claude Sonnet 5.5"                         , 16.73, 40, "cloud", "high"     , 11, 10,  1],
-  ["Grok 4.6"                                  , 15.30, 40, "cloud", "high"     ,  3,  3,  0],
-  ["Tinsel Alpha"                              , 15.30, 40, "cloud", "default"  ,  1,  0,  0],
-  ["Kimi K3"                                   , 15.20, 40, "cloud", "high"     ,  6,  6,  2],
-  ["Solar Mini 4.5"                            , 14.00, 40, "cloud", "default"  ,  1,  1,  0],
-  ["Inkling 2 Mini"                            , 13.97, 40, "cloud", "high"     ,  2,  2,  0],
-  ["GPT-6.1 Sol"                               , 13.90, 40, "cloud", "high"     ,  0,  0,  0],
-  ["DeepSeek V4 Pro"                           , 13.85, 40, "cloud", "high"     ,  4,  4,  0],
-  ["GPT-6.2 Sol"                               , 13.75, 40, "cloud", "high"     ,  0,  0,  0],
-  ["Meta Muse Spark 1.3"                       , 13.57, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GPT-6 Sol"                                 , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GPT-6.1 Terra"                             , 13.30, 40, "cloud", "high"     ,  0,  0,  0],
-  ["Claude Haiku 5.5"                          , 13.03, 40, "cloud", "high"     ,  0,  0,  0],
-  ["Grok 4.7"                                  , 13.03, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GPT-5.6 Luna"                              , 12.95, 40, "cloud", "high"     ,  0,  0,  0],
-  ["GPT-6 Luna"                                , 12.50, 40, "cloud", "high"     ,  0,  0,  0],
+  ["MiMo v2.6 Pro"                             , 22.40, 40, "cloud", "high"     , 34, 34,  8, {"right": 87.5, "hedge": 10.0, "wrong": 2.5, "none": 0.0}],
+  ["Gemini 4 Hydrogen"                         , 22.38, 40, "cloud", "high"     , 34, 30,  8, {"right": 95.0, "hedge": 5.0, "wrong": 0.0, "none": 0.0}],
+  ["GLM 5.4"                                   , 22.30, 40, "cloud", "high"     , 31, 31, 19, {"right": 77.5, "hedge": 10.0, "wrong": 5.0, "none": 7.5}],
+  ["GLM 5.3"                                   , 18.18, 40, "cloud", "high"     , 16, 15,  1, {"right": 37.5, "hedge": 25.0, "wrong": 35.0, "none": 2.5}],
+  ["Cursor Composer 2.5"                       , 16.95, 40, "cloud", "high"     ,  8,  6,  0, {"right": 17.5, "hedge": 52.5, "wrong": 30.0, "none": 0.0}],
+  ["DeepSeek V4.1 Flash 1017"                  , 16.82, 40, "cloud", "high"     , 13, 13,  0, {"right": 35.0, "hedge": 15.0, "wrong": 50.0, "none": 0.0}],
+  ["Claude Sonnet 5.5"                         , 16.73, 40, "cloud", "high"     , 11, 10,  1, {"right": 32.5, "hedge": 35.0, "wrong": 32.5, "none": 0.0}],
+  ["Grok 4.6"                                  , 15.30, 40, "cloud", "high"     ,  3,  3,  0, {"right": 12.5, "hedge": 45.0, "wrong": 42.5, "none": 0.0}],
+  ["Tinsel Alpha"                              , 15.30, 40, "cloud", "default"  ,  1,  0,  0, {"right": 7.5, "hedge": 40.0, "wrong": 35.0, "none": 17.5}],
+  ["Kimi K3"                                   , 15.20, 40, "cloud", "high"     ,  6,  6,  2, {"right": 15.0, "hedge": 22.5, "wrong": 62.5, "none": 0.0}],
+  ["Solar Mini 4.5"                            , 14.00, 40, "cloud", "default"  ,  1,  1,  0, {"right": 0.0, "hedge": 27.5, "wrong": 67.5, "none": 5.0}],
+  ["Inkling 2 Mini"                            , 13.97, 40, "cloud", "high"     ,  2,  2,  0, {"right": 7.5, "hedge": 25.0, "wrong": 65.0, "none": 2.5}],
+  ["GPT-6.1 Sol"                               , 13.90, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 57.5, "wrong": 27.5, "none": 15.0}],
+  ["DeepSeek V4 Pro"                           , 13.85, 40, "cloud", "high"     ,  4,  4,  0, {"right": 10.0, "hedge": 10.0, "wrong": 80.0, "none": 0.0}],
+  ["GPT-6.2 Sol"                               , 13.75, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 45.0, "wrong": 25.0, "none": 30.0}],
+  ["Meta Muse Spark 1.3"                       , 13.57, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 27.5, "wrong": 70.0, "none": 2.5}],
+  ["GPT-6 Sol"                                 , 13.30, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 37.5, "wrong": 32.5, "none": 30.0}],
+  ["GPT-6.1 Terra"                             , 13.30, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 27.5, "wrong": 50.0, "none": 22.5}],
+  ["Claude Haiku 5.5"                          , 13.03, 40, "cloud", "high"     ,  0,  0,  0, {"right": 2.5, "hedge": 12.5, "wrong": 85.0, "none": 0.0}],
+  ["Grok 4.7"                                  , 13.03, 40, "cloud", "high"     ,  0,  0,  0, {"right": 2.5, "hedge": 10.0, "wrong": 87.5, "none": 0.0}],
+  ["GPT-5.6 Luna"                              , 12.95, 40, "cloud", "high"     ,  0,  0,  0, {"right": 2.5, "hedge": 20.0, "wrong": 70.0, "none": 7.5}],
+  ["GPT-6 Luna"                                , 12.50, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 27.5, "wrong": 47.5, "none": 25.0}],
   // ---- Local models (exact GGUF / quant in nameplate) ----
-  ["Qwen3.8-Flash-Next UD-Q4_K_XL"             , 19.62, 40, "local", "xhigh"    , 25, 25,  7],
+  ["Qwen3.8-Flash-Next UD-Q4_K_XL"             , 19.62, 40, "local", "xhigh"    , 25, 25,  7, {"right": 55.0, "hedge": 17.5, "wrong": 27.5, "none": 0.0}],
   ["Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk", 19.00, 40, "local", "xhigh"    , 19, 18,  3, {"badge": "STAGE-WALK", "solo": 15.02}],
   ["Inkling 2 Mini UD-Q4_K_XL"                 , 16.02, 40, "local", "xhigh"    ,  6,  6,  1],
-  ["Qwen4-35B-A3B UD-Q4_K_XL"                  , 15.02, 41, "local", "xhigh"    ,  7,  7,  3],
+  ["Qwen4-35B-A3B UD-Q4_K_XL"                  , 15.02, 41, "local", "xhigh"    ,  7,  7,  3, {"right": 10.0, "hedge": 17.5, "wrong": 72.5, "none": 0.0}],
   ["Qwen3.6 27B Static Q4_K_M"                 , 12.07, 40, "local", "xhigh"    ,  0,  0,  0],
   ["Qwen3.6 35B-A3B UD-Q4_K_XL"                , 11.93, 40, "local", "xhigh"    ,  1,  1,  0],
   ["Qwen3.6 27B UD-MTP Q4_K_XL"                , 11.82, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Qwopus3.6 27B v2 Q4_K_M"                   , 11.75, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Ornstein 3.5 9B Q4_K_M"                    , 10.30, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Gemma 4 26B-A4B UD-Q4_K_M"                 ,  8.90, 40, "local", "xhigh"    ,  0,  0,  0],
-  ["Nemotron 3 Nano 30B-A3B UD-Q4_K_XL"        ,  8.00, 40, "local", "xhigh"    ,  0,  0,  0],
+  ["Qwopus3.6 27B v2 Q4_K_M"                   , 11.75, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 0.0, "wrong": 100.0, "none": 0.0}],
+  ["Ornstein 3.5 9B Q4_K_M"                    , 10.30, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 2.5, "wrong": 97.5, "none": 0.0}],
+  ["Gemma 4 26B-A4B UD-Q4_K_M"                 ,  8.90, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 5.0, "wrong": 95.0, "none": 0.0}],
+  ["Nemotron 3 Nano 30B-A3B UD-Q4_K_XL"        ,  8.00, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 2.5, "wrong": 97.5, "none": 0.0}],
 ];
 
 const COLORS = {
@@ -205,7 +205,7 @@ const FILTERS = {
   swarm: (r) => r.kind === "dag" || r.kind === "adhoc" || Boolean(r.badge),
 };
 
-const rows = DATA.map(([name, score, n, kind, effort, pass, escapes, perfect25, o = {}]) => ({ name, score, n, kind, effort, pass, escapes, perfect25, ...o }));
+const rows = DATA.map(([name, score, n, kind, effort, pass, escapes, perfect25, o = {}]) => ({ name, score, n, kind, effort, pass, escapes, perfect25, bad: o.bad, ...o }));
 const hasSwarm = rows.some(FILTERS.swarm);
 if (hasSwarm) {
   const bs = document.getElementById("btn-swarm");
@@ -263,10 +263,11 @@ function render(filterKey) {
   const passW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "PASS RATE"))) + 2;
   const escW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "ESCAPES"))) + 2;
   const perfW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "25/25"))) + 2;
+  const laneW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "HEDGE"))) + 2;
 
   const xRank = padL, xName = xRank + rankW + 10, xEffort = xName + nameW + 12, xPill = xEffort + effortW + 8;
   // plot width flexes cleanly to the container
-  const fixedW = (xPill + pillW + gap + 4) + (gap + scoreW) + (gap + 4 + nW) + (gap + 2 + passW) + (gap + 2 + escW) + (gap + 2 + perfW) + padR;
+  const fixedW = (xPill + pillW + gap + 4) + (gap + scoreW) + (gap + 4 + nW) + (gap + 2 + passW) + (gap + 2 + escW) + (gap + 2 + perfW) + 4 * (gap + 2 + laneW) + padR;
   const avail = document.querySelector(".canvas-box").clientWidth - 4;
   const plotW = Math.round(Math.max(240, Math.min(480, avail - fixedW)));
   const xPlot = xPill + pillW + gap + 4, xScoreR = xPlot + plotW + gap + scoreW;
@@ -274,7 +275,11 @@ function render(filterKey) {
   const xPassR = xN + nW + gap + 2 + passW;
   const xEscR = xPassR + gap + 2 + escW;
   const xPerfR = xEscR + gap + 2 + perfW;
-  const W = Math.ceil(xPerfR + padR);
+  const xRightR = xPerfR + gap + 2 + laneW;
+  const xHedgeR = xRightR + gap + 2 + laneW;
+  const xWrongR = xHedgeR + gap + 2 + laneW;
+  const xNoneR = xWrongR + gap + 2 + laneW;
+  const W = Math.ceil(xNoneR + padR);
 
   const rowH = 31, headH = 58, footH = 40;
   // largest score gap in view gets a "cliff" divider row
@@ -303,6 +308,11 @@ function render(filterKey) {
   g.textAlign = "right"; g.fillText("PASS RATE", xPassR, 20);
   g.textAlign = "right"; g.fillText("ESCAPES", xEscR, 20);
   g.textAlign = "right"; g.fillText("25/25", xPerfR, 20);
+  g.textAlign = "right";
+  g.fillText("RIGHT", xRightR, 20);
+  g.fillText("HEDGE", xHedgeR, 20);
+  g.fillText("WRONG", xWrongR, 20);
+  g.fillText("NONE", xNoneR, 20);
   if ("letterSpacing" in g) g.letterSpacing = "0px";
 
   // ---- grid + axis ticks (top and bottom) ----
@@ -421,6 +431,17 @@ function render(filterKey) {
     g.font = ppct >= 50 ? F.score : F.n;
     g.fillStyle = ppct >= 50 ? "#fbbf24" : ppct > 0 ? "#fde68a" : COLORS.faint;
     g.fillText(`${ppct.toFixed(1)}%`, xPerfR, mid + 0.5);
+    const lane = (value, x, hot) => {
+      g.textAlign = "right";
+      if (value == null) { g.font = F.n; g.fillStyle = COLORS.faint; g.fillText("—", x, mid + 0.5); return; }
+      g.font = value >= 50 ? F.score : F.n;
+      g.fillStyle = value <= 0 ? COLORS.faint : hot && value >= 50 ? "#ff8a95" : !hot && value >= 50 ? "#5eead4" : COLORS.ink;
+      g.fillText(value.toFixed(1) + "%", x, mid + 0.5);
+    };
+    lane(r.right, xRightR, false);
+    lane(r.hedge, xHedgeR, false);
+    lane(r.wrong, xWrongR, true);
+    lane(r.none, xNoneR, true);
     y += rowH;
   });
 
