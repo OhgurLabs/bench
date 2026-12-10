@@ -45,11 +45,11 @@ Updated `2026-12-10` · `36` evaluated arms · Full machine-readable data in [`d
 | #25 | Grok 4.7 | high | 13.03 | 40 | 0.0% | 0.0% | 0.0% |
 | #27 | GPT-5.6 Luna | high | 12.95 | 40 | 0.0% | 0.0% | 0.0% |
 | #28 | GPT-6 Luna | high | 12.50 | 40 | 0.0% | 0.0% | 0.0% |
-| #29 | Qwen3.6 27B Static Q4_K_M | xhigh | 12.07 | 40 | 0.0% | 0.0% | 0.0% |
-| #30 | Qwen3.6 35B-A3B UD-Q4_K_XL | xhigh | 11.93 | 40 | 2.5% | 2.5% | 0.0% |
-| #31 | Qwen3.6 27B UD-MTP Q4_K_XL | xhigh | 11.82 | 40 | 0.0% | 0.0% | 0.0% |
-| #32 | Qwopus3.6 27B v2 Q4_K_M | xhigh | 11.75 | 40 | 0.0% | 0.0% | 0.0% |
-| #33 | Ornstein 3.5 9B Q4_K_M | xhigh | 10.30 | 40 | 0.0% | 0.0% | 0.0% |
-| #34 | Nanbeige 4.3 3B Q4_K_M | xhigh | 10.12 | 40 | 0.0% | 0.0% | 0.0% |
-| #35 | Gemma 4 26B-A4B UD-Q4_K_M | xhigh | 8.90 | 40 | 0.0% | 0.0% | 0.0% |
-| #36 | Nemotron 3 Nano 30B-A3B UD-Q4_K_XL | xhigh | 8.00 | 40 | 0.0% | 0.0% | 0.0% |
+| #29 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 12.07 | 40 | 0.0% | 0.0% | 0.0% |
+| #30 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.93 | 40 | 2.5% | 2.5% | 0.0% |
+| #31 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.82 | 40 | 0.0% | 0.0% | 0.0% |
+| #32 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.75 | 40 | 0.0% | 0.0% | 0.0% |
+| #33 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 10.30 | 40 | 0.0% | 0.0% | 0.0% |
+| #34 | Nanbeige4.3-3B-Q4_K_M.gguf | xhigh | 10.12 | 40 | 0.0% | 0.0% | 0.0% |
+| #35 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.90 | 40 | 0.0% | 0.0% | 0.0% |
+| #36 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 8.00 | 40 | 0.0% | 0.0% | 0.0% |

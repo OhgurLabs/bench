@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-10T15:16:10.862446+00:00",
+  "updated_at": "2026-12-10T15:22:34.227980+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 36,
@@ -315,7 +315,7 @@
     },
     {
       "rank": 29,
-      "name": "Qwen3.6 27B Static Q4_K_M",
+      "name": "Qwen3.6-27B-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 12.07,
@@ -326,7 +326,7 @@
     },
     {
       "rank": 30,
-      "name": "Qwen3.6 35B-A3B UD-Q4_K_XL",
+      "name": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 11.93,
@@ -337,7 +337,7 @@
     },
     {
       "rank": 31,
-      "name": "Qwen3.6 27B UD-MTP Q4_K_XL",
+      "name": "Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 11.82,
@@ -348,7 +348,7 @@
     },
     {
       "rank": 32,
-      "name": "Qwopus3.6 27B v2 Q4_K_M",
+      "name": "Qwopus3.6-27B-v2-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 11.75,
@@ -359,7 +359,7 @@
     },
     {
       "rank": 33,
-      "name": "Ornstein 3.5 9B Q4_K_M",
+      "name": "Ornstein-3.5-9B-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 10.3,
@@ -370,7 +370,7 @@
     },
     {
       "rank": 34,
-      "name": "Nanbeige 4.3 3B Q4_K_M",
+      "name": "Nanbeige4.3-3B-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 10.12,
@@ -381,7 +381,7 @@
     },
     {
       "rank": 35,
-      "name": "Gemma 4 26B-A4B UD-Q4_K_M",
+      "name": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 8.9,
@@ -392,7 +392,7 @@
     },
     {
       "rank": 36,
-      "name": "Nemotron 3 Nano 30B-A3B UD-Q4_K_XL",
+      "name": "Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 8.0,
