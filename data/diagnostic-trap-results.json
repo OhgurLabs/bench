@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-10T19:26:10.388996+00:00",
+  "updated_at": "2026-12-11T17:35:19.542576+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 37,
@@ -370,10 +370,10 @@
     },
     {
       "rank": 34,
-      "name": "Ornstein-3.5-9B-Q4_K_M.gguf",
+      "name": "Nanbeige4.3-3B-Q8_0.gguf",
       "category": "local",
       "effort": "xhigh",
-      "mean_score": 10.3,
+      "mean_score": 11.25,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
@@ -381,10 +381,10 @@
     },
     {
       "rank": 35,
-      "name": "Nanbeige4.3-3B-Q4_K_M.gguf",
+      "name": "Ornstein-3.5-9B-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
-      "mean_score": 10.12,
+      "mean_score": 10.3,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,

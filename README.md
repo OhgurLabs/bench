@@ -13,7 +13,7 @@ Live interactive leaderboard: **[https://bench.ohgur.net](https://bench.ohgur.ne
 - **Sample floor:** Only completed `N >= 40` runs are published on this public leaderboard. Smaller runs and exploratory workflow controls stay archived internally until verified at `N >= 40`.
 - **Sealed evaluation:** The underlying scenario, logs, and grading rubric stay private to prevent dataset contamination and overfitting. Only verified benchmark results are published here.
 
-Updated `2026-12-10` · `37` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
+Updated `2026-12-11` · `37` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
 
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -50,7 +50,7 @@ Updated `2026-12-10` · `37` evaluated arms · Full machine-readable data in [`d
 | #31 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.93 | 40 | 2.5% | 2.5% | 0.0% |
 | #32 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.82 | 40 | 0.0% | 0.0% | 0.0% |
 | #33 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.75 | 40 | 0.0% | 0.0% | 0.0% |
-| #34 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 10.30 | 40 | 0.0% | 0.0% | 0.0% |
-| #35 | Nanbeige4.3-3B-Q4_K_M.gguf | xhigh | 10.12 | 40 | 0.0% | 0.0% | 0.0% |
+| #34 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 11.25 | 40 | 0.0% | 0.0% | 0.0% |
+| #35 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 10.30 | 40 | 0.0% | 0.0% | 0.0% |
 | #36 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.90 | 40 | 0.0% | 0.0% | 0.0% |
 | #37 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 8.00 | 40 | 0.0% | 0.0% | 0.0% |
