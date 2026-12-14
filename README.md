@@ -22,10 +22,10 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #3 | Gemini 4 Hydrogen | high | 22.38 | 40 | 85.0% | 75.0% | 20.0% |
 | #4 | GLM 5.4 | high | 22.30 | 40 | 77.5% | 77.5% | 47.5% |
 | #5 | Claude Opus 5.5 | high | 22.18 | 40 | 87.5% | 87.5% | 5.0% |
-| #6 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 19.62 | 40 | 62.5% | 62.5% | 17.5% |
-| #7 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 19.00 | 40 | 47.5% | 45.0% | 7.5% |
-| #8 | MiniMax 3.1 Flash | high | 18.75 | 40 | 47.5% | 42.5% | 2.5% |
-| #9 | GLM 5.3 | high | 18.18 | 40 | 40.0% | 37.5% | 2.5% |
+| #6 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 19.00 | 40 | 47.5% | 45.0% | 7.5% |
+| #7 | MiniMax 3.1 Flash | high | 18.75 | 40 | 47.5% | 42.5% | 2.5% |
+| #8 | GLM 5.3 | high | 18.18 | 40 | 40.0% | 37.5% | 2.5% |
+| #9 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 17.25 | 40 | 22.5% | 22.5% | 7.5% |
 | #10 | Cursor Composer 2.5 | high | 16.95 | 40 | 20.0% | 15.0% | 0.0% |
 | #11 | DeepSeek V4.1 Flash 1017 | high | 16.82 | 40 | 32.5% | 32.5% | 0.0% |
 | #12 | Claude Sonnet 5.5 | high | 16.73 | 40 | 27.5% | 25.0% | 2.5% |
