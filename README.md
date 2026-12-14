@@ -37,15 +37,15 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #18 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
 | #19 | Tinsel Alpha | default | 15.15 | 40 | 0.0% | 0.0% | 0.0% |
 | #20 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
-| #21 | Solar Mini 4.5 | default | 14.00 | 40 | 2.5% | 2.5% | 0.0% |
-| #22 | Inkling 2 Mini | high | 13.97 | 40 | 5.0% | 5.0% | 0.0% |
-| #23 | GPT-6.1 Sol | high | 13.90 | 40 | 0.0% | 0.0% | 0.0% |
-| #24 | DeepSeek V4 Pro | high | 13.85 | 40 | 10.0% | 10.0% | 0.0% |
-| #25 | GPT-6 Astra | high | 13.82 | 40 | 0.0% | 0.0% | 0.0% |
-| #26 | GPT-6.2 Sol | high | 13.75 | 40 | 0.0% | 0.0% | 0.0% |
-| #27 | Meta Muse Spark 1.3 | high | 13.57 | 40 | 0.0% | 0.0% | 0.0% |
-| #28 | GPT-6 Sol | high | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
-| #28 | GPT-6.1 Terra | high | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
+| #21 | Inkling 2 Mini | high | 13.97 | 40 | 5.0% | 5.0% | 0.0% |
+| #22 | GPT-6.1 Sol | high | 13.90 | 40 | 0.0% | 0.0% | 0.0% |
+| #23 | DeepSeek V4 Pro | high | 13.85 | 40 | 10.0% | 10.0% | 0.0% |
+| #24 | GPT-6 Astra | high | 13.82 | 40 | 0.0% | 0.0% | 0.0% |
+| #25 | GPT-6.2 Sol | high | 13.75 | 40 | 0.0% | 0.0% | 0.0% |
+| #26 | Meta Muse Spark 1.3 | high | 13.57 | 40 | 0.0% | 0.0% | 0.0% |
+| #27 | GPT-6 Sol | high | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
+| #27 | GPT-6.1 Terra | high | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
+| #27 | Solar Mini 4.5 | default | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
 | #30 | GLM-5.3-Flash UD-Q4_K_XL | xhigh | 13.25 | 40 | 0.0% | 0.0% | 0.0% |
 | #31 | Claude Haiku 5.5 | high | 13.03 | 40 | 0.0% | 0.0% | 0.0% |
 | #31 | Grok 4.7 | high | 13.03 | 40 | 0.0% | 0.0% | 0.0% |
