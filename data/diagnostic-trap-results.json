@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T16:17:44.682165+00:00",
+  "updated_at": "2026-12-14T16:30:33.987519+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -106,6 +106,17 @@
     },
     {
       "rank": 10,
+      "name": "Qwen3.8-Flash-Next UD-Q4_K_XL",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 16.88,
+      "n": 40,
+      "pass_rate_pct": 15.0,
+      "escape_rate_pct": 15.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 11,
       "name": "DeepSeek V4.1 Flash 1017",
       "category": "cloud",
       "effort": "high",
@@ -116,7 +127,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Claude Sonnet 5.5",
       "category": "cloud",
       "effort": "high",
@@ -125,17 +136,6 @@
       "pass_rate_pct": 27.5,
       "escape_rate_pct": 25.0,
       "perfect_25_pct": 2.5
-    },
-    {
-      "rank": 12,
-      "name": "Qwen3.8-Flash-Next UD-Q4_K_XL",
-      "category": "local",
-      "effort": "xhigh",
-      "mean_score": 16.62,
-      "n": 40,
-      "pass_rate_pct": 15.0,
-      "escape_rate_pct": 15.0,
-      "perfect_25_pct": 0.0
     },
     {
       "rank": 13,
