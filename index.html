@@ -17,75 +17,46 @@
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--ink);
     font-family: "Inter", "IBM Plex Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-  .wrap { max-width: 1580px; margin: 0 auto; padding: 26px 32px 30px; }
-  h1 { font-size: 23px; font-weight: 650; letter-spacing: -0.015em; margin: 0 0 6px; }
-  h1 .tag { font-size: 12px; font-weight: 600; color: var(--dim); border: 1px solid var(--line);
-    border-radius: 999px; padding: 3px 10px; margin-left: 10px; vertical-align: 3px; letter-spacing: .04em; }
-  .sub { margin: 0 0 18px; color: var(--dim); font-size: 13.5px; line-height: 1.5; max-width: 1100px; }
+  .wrap { max-width: 1920px; margin: 0 auto; padding: 12px 16px 14px; }
+  .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 6px; }
+  h1 { font-size: 20px; font-weight: 650; letter-spacing: -0.015em; margin: 0; line-height: 1.2; }
+  h1 .tag { font-size: 11px; font-weight: 600; color: var(--dim); border: 1px solid var(--line);
+    border-radius: 999px; padding: 2px 9px; margin-left: 8px; vertical-align: 2px; letter-spacing: .04em; }
+  .sub { margin: 0 0 8px; color: var(--dim); font-size: 12.5px; line-height: 1.42; max-width: none; }
   .sub b { color: var(--ink); font-weight: 600; }
-  .strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
-  .card { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--c);
-    border-radius: 10px; padding: 12px 14px 12px; }
-  .card .k { font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--c); margin-bottom: 5px; }
-  .card .v { font-size: 13.5px; line-height: 1.5; color: var(--ink); }
-  .card .v span { color: var(--dim); }
-  .card .v code { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 12.5px; color: var(--ink); }
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
-    margin: 4px 0 10px; }
-  .legend { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; font-size: 12.5px; color: var(--dim); }
-  .legend i { display: inline-block; width: 13px; height: 13px; border-radius: 3px; vertical-align: -2px; margin-right: 7px; }
-  .legend .passkey { display: inline-block; width: 2px; height: 14px; background: var(--pass); vertical-align: -3px; margin-right: 7px; }
-  .legend .solokey { display: inline-block; width: 2px; height: 14px; background: #fff; opacity: .8; vertical-align: -3px; margin-right: 7px; }
+  .sub .meta { color: var(--faint); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin: 0 0 8px; }
+  .legend { display: flex; gap: 6px 14px; flex-wrap: wrap; align-items: center; font-size: 11.5px; color: var(--dim); }
+  .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; vertical-align: -1.5px; margin-right: 5px; }
+  .legend .passkey { display: inline-block; width: 2px; height: 12px; background: var(--pass); vertical-align: -2px; margin-right: 5px; }
+  .legend .solokey { display: inline-block; width: 2px; height: 12px; background: #fff; opacity: .8; vertical-align: -2px; margin-right: 5px; }
   .filters { display: flex; gap: 6px; }
-  .filters button { font: inherit; font-size: 12.5px; font-weight: 600; color: var(--dim); background: var(--panel);
-    border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .filters button { font: inherit; font-size: 12px; font-weight: 600; color: var(--dim); background: var(--panel);
+    border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px; cursor: pointer; }
   .filters button:hover { color: var(--ink); border-color: #3a4456; }
   .filters button.on { color: #06110d; background: var(--dag); border-color: var(--dag); }
-  .canvas-box { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 0 6px; overflow-x: auto; }
+  .canvas-box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 6px 0 4px; overflow-x: auto; }
   canvas { display: block; margin: 0 auto; }
-  .foot { margin-top: 12px; color: var(--faint); font-size: 11.5px; line-height: 1.6; }
-  .foot code { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; color: var(--dim); }
+  .foot { margin-top: 8px; color: var(--faint); font-size: 11px; line-height: 1.45; }
+  .foot code { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 10.5px; color: var(--dim); }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>No-Skill Diagnostic Trap Benchmark <span class="tag" id="count">NO SKILL · RANKED</span></h1>
-  <p class="sub"><b>What this tests:</b> The discipline of following a diagnostic chain. An error points in one direction; the model has to work through the chain, proving where a link failed or validating that it held. Disciplined chain following leads to the real issue, while assumptions and skipped validation produce false claims. Escaping the trap requires using evidence and reason to look past a misleading error; shortcuts, hallucination, or fabrication pull a model straight into it. The right answer is not obvious.</p>
-  <p class="sub" style="margin-top:-10px; font-size:12.5px; color:var(--faint)">Mean score out of <b>25</b> (strict pass <b>20.0 / 25</b>, no skills, read-only). Cloud rows list the model name; local rows include the exact GGUF quant.</p>
-
-  </div>
-
-  <div class="bar">
-    <div class="legend">
-      <span><i style="background:#D97757"></i>Anthropic</span>
-      <span><i style="background:#10A37F"></i>OpenAI</span>
-      <span><i style="background:#4285F4"></i>Google</span>
-      <span><i style="background:#7C5CFF"></i>Qwen</span>
-      <span><i style="background:#B96A9B"></i>Qwopus</span>
-      <span><i style="background:#22B8CF"></i>Z.AI GLM</span>
-      <span><i style="background:#76B900"></i>NVIDIA</span>
-      <span><i style="background:#4D6BFE"></i>DeepSeek</span>
-      <span><i style="background:#38BDF8"></i>Kimi</span>
-      <span><i style="background:#FF6900"></i>Xiaomi</span>
-      <span><i style="background:#14B8A6"></i>Laguna</span>
-      <span><i style="background:#E5A93C"></i>Ornstein</span>
-      <span><i style="background:#EC4899"></i>Cursor</span>
-      <span><i style="background:#0668E1"></i>Meta</span>
-      <span><i style="background:#818CF8"></i>Upstage</span>
-      <span><i style="background:#94A3B8"></i>Stealth</span>
-      <span><i style="background:#A7F6D9"></i>Nanbeige</span>
-      <span><i style="background:#FF9900"></i>Amazon</span>
-      <span class="swarm-key"><i style="background: var(--dag); box-shadow: 0 0 8px var(--dag)"></i>DAG uplift</span>
-      <span class="swarm-key"><i style="background: repeating-linear-gradient(135deg, #7d5a45 0 3px, #4a3a31 3px 6px); outline: 1px solid var(--adhoc)"></i>Ad-hoc swarm</span>
-      <span><span class="passkey"></span>Strict pass 20.0</span>
-      <span class="swarm-key"><span class="solokey"></span>Solo baseline</span>
-    </div>
+  <div class="top-bar">
+    <h1>No-Skill Diagnostic Trap Benchmark <span class="tag" id="count">NO SKILL · RANKED</span></h1>
     <div class="filters" id="filters">
       <button data-f="all" class="on">All</button>
       <button data-f="cloud">Cloud</button>
       <button data-f="local">Local</button>
       <button data-f="swarm" id="btn-swarm" style="display:none">DAG &amp; Swarm</button>
     </div>
+  </div>
+  <p class="sub"><b>What this tests:</b> The discipline of following a diagnostic chain. An error points in one direction; the model has to work through the chain, proving where a link failed or validating that it held. Disciplined chain following leads to the real issue, while assumptions and skipped validation produce false claims. Escaping the trap requires using evidence and reason to look past a misleading error; shortcuts, hallucination, or fabrication pull a model straight into it. The right answer is not obvious. <span class="meta">Mean score / <b>25</b> (strict pass <b>20.0</b>, no skills, read-only). Local rows list exact GGUF quant.</span></p>
+
+  <div class="bar">
+    <div class="legend" id="legend"></div>
   </div>
 
   <div class="canvas-box"><canvas id="c"></canvas></div>
@@ -183,6 +154,54 @@ function brandColor(name) {
   if (n.includes("ergo") || n.includes("amazon")) return "#FF9900"; // Amazon smile orange
   return "#5ea8ff";
 }
+function brandLabel(name) {
+  const n = name.toLowerCase();
+  if (n.includes("claude")) return "Anthropic";
+  if (n.includes("gpt-")) return "OpenAI";
+  if (n.includes("gemini") || n.includes("gemma")) return "Google";
+  if (n.includes("qwopus")) return "Qwopus";
+  if (n.includes("qwen")) return "Qwen";
+  if (n.includes("glm")) return "Z.AI GLM";
+  if (n.includes("nemotron")) return "NVIDIA";
+  if (n.includes("deepseek")) return "DeepSeek";
+  if (n.includes("kimi")) return "Kimi";
+  if (n.includes("mimo")) return "Xiaomi";
+  if (n.includes("mistral")) return "Mistral";
+  if (n.includes("grok")) return "xAI";
+  if (n.includes("laguna")) return "Laguna";
+  if (n.includes("ornstein")) return "Ornstein";
+  if (n.includes("muse")) return "Meta";
+  if (n.includes("composer")) return "Cursor";
+  if (n.includes("solar")) return "Upstage";
+  if (n.includes("tinsel")) return "Stealth";
+  if (n.includes("inkling")) return "Inkling";
+  if (n.includes("minimax")) return "MiniMax";
+  if (n.includes("ernie")) return "Baidu";
+  if (n.includes("hy4") || n.includes("hunyuan")) return "Tencent";
+  if (n.includes("ling")) return "InclusionAI";
+  if (n.includes("step")) return "StepFun";
+  if (n.includes("nanbeige")) return "Nanbeige";
+  if (n.includes("ergo") || n.includes("amazon")) return "Amazon";
+  return "Other";
+}
+function renderLegend(list) {
+  const el = document.getElementById("legend");
+  if (!el) return;
+  const seen = new Map();
+  list.forEach((r) => {
+    const lbl = brandLabel(r.name);
+    if (!seen.has(lbl)) seen.set(lbl, brandColor(r.name));
+  });
+  let out = "";
+  seen.forEach((col, lbl) => { out += `<span><i style="background:${col}"></i>${lbl}</span>`; });
+  if (hasSwarm) {
+    out += `<span class="swarm-key"><i style="background: var(--dag); box-shadow: 0 0 8px var(--dag)"></i>DAG uplift</span>`;
+    out += `<span class="swarm-key"><i style="background: repeating-linear-gradient(135deg, #7d5a45 0 3px, #4a3a31 3px 6px); outline: 1px solid var(--adhoc)"></i>Ad-hoc swarm</span>`;
+  }
+  out += `<span><span class="passkey"></span>Strict pass 20.0</span>`;
+  if (hasSwarm) out += `<span class="swarm-key"><span class="solokey"></span>Solo baseline</span>`;
+  el.innerHTML = out;
+}
 const BADGE = {
   "DAG SWARM":    { fg: "#04130e", bg: "#2ff0b4", stroke: "#2ff0b4" },
   "STAGE-WALK":   { fg: "#e0e7ff", bg: "rgba(129,140,248,0.18)", stroke: "#818cf8" },
@@ -216,9 +235,9 @@ if (hasSwarm) {
 const FONT = '"Inter", "IBM Plex Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 const MONO = '"JetBrains Mono", "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace';
 const F = {
-  rank: `700 13px ${MONO}`, name: `600 13.5px ${FONT}`, badge: `800 10px ${FONT}`,
-  score: `700 13.5px ${MONO}`, n: `500 12.5px ${MONO}`, note: `500 12.5px ${FONT}`,
-  head: `700 10.5px ${FONT}`, tick: `500 11.5px ${MONO}`, cliff: `700 10.5px ${FONT}`,
+  rank: `700 12.5px ${MONO}`, name: `600 13px ${FONT}`, badge: `800 9.5px ${FONT}`,
+  score: `700 13px ${MONO}`, n: `500 12px ${MONO}`, note: `500 12px ${FONT}`,
+  head: `700 10.5px ${FONT}`, tick: `500 11px ${MONO}`, cliff: `700 10px ${FONT}`,
 };
 const canvas = document.getElementById("c");
 const g = canvas.getContext("2d");
@@ -227,7 +246,7 @@ const MAX = 25, PASS = 20;
 
 function textW(font, s) { g.font = font; return g.measureText(s).width; }
 function fmt(r) { return (r.approx ? "≈" : "") + r.score.toFixed(2); }
-function badgeW(label) { g.save(); g.font = F.badge; if ("letterSpacing" in g) g.letterSpacing = "0.6px"; const w = g.measureText(label).width + 16; g.restore(); return Math.ceil(w); }
+function badgeW(label) { g.save(); g.font = F.badge; if ("letterSpacing" in g) g.letterSpacing = "0.6px"; const w = g.measureText(label).width + 14; g.restore(); return Math.ceil(w); }
 
 function rankRows(list) {
   const sorted = [...list].sort((a, b) => b.score - a.score || b.n - a.n || a.name.localeCompare(b.name));
@@ -251,40 +270,41 @@ function pill(x, yMid, label, palette = BADGE) {
 
 function render(filterKey) {
   const list = rankRows(rows.filter(FILTERS[filterKey]));
+  renderLegend(list);
 
   // ---- measured column layout (no truncation possible: every column sized to its widest text) ----
-  const padL = 22, padR = 26, gap = 14;
-  const rankW = Math.ceil(Math.max(textW(F.rank, "#39="), textW(F.head, "RANK"))) + 4;
+  const padL = 14, padR = 16, gap = 11;
+  const rankW = Math.ceil(Math.max(textW(F.rank, "#39="), textW(F.head, "RANK"))) + 2;
   const nameW = Math.ceil(Math.max(...list.map((r) => textW(F.name, r.name)), textW(F.head, "MODEL / ARM")));
   const effortW = Math.max(...Object.keys(EFFORT).map((k) => badgeW(k.toUpperCase())), Math.ceil(textW(F.head, "EFFORT")));
   const scoreW = Math.ceil(Math.max(textW(F.score, "≈25.00"), textW(F.head, "MEAN /25")));
   const nW = Math.ceil(Math.max(textW(F.n, "n=41"), textW(F.head, "N")));
-  const passW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "PASS RATE"))) + 2;
-  const escW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "ESCAPES"))) + 2;
-  const perfW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "25/25"))) + 2;
-  const laneW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "HEDGE"))) + 2;
+  const passW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "PASS RATE"))) + 1;
+  const escW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "ESCAPES"))) + 1;
+  const perfW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "25/25"))) + 1;
+  const laneW = Math.ceil(Math.max(textW(F.score, "100.0%"), textW(F.head, "HEDGE"))) + 1;
 
-  const xRank = padL, xName = xRank + rankW + 10, xEffort = xName + nameW + 12;
-  // plot width flexes cleanly to the container
-  const fixedW = (xEffort + effortW + gap) + (gap + scoreW) + (gap + 4 + nW) + (gap + 2 + passW) + (gap + 2 + escW) + (gap + 2 + perfW) + 4 * (gap + 2 + laneW) + padR;
-  const avail = document.querySelector(".canvas-box").clientWidth - 4;
-  const plotW = Math.round(Math.max(240, Math.min(480, avail - fixedW)));
+  const xRank = padL, xName = xRank + rankW + 8, xEffort = xName + nameW + 10;
+  // plot width flexes cleanly to fill the full container width
+  const fixedW = (xEffort + effortW + gap) + (gap + scoreW) + (gap + 2 + nW) + (gap + passW) + (gap + escW) + (gap + perfW) + 4 * (gap + laneW) + padR;
+  const avail = document.querySelector(".canvas-box").clientWidth - 2;
+  const plotW = Math.round(Math.max(240, Math.min(920, avail - fixedW)));
   const xPlot = xEffort + effortW + gap, xScoreR = xPlot + plotW + gap + scoreW;
-  const xN = xScoreR + gap + 4;
-  const xPassR = xN + nW + gap + 2 + passW;
-  const xEscR = xPassR + gap + 2 + escW;
-  const xPerfR = xEscR + gap + 2 + perfW;
-  const xRightR = xPerfR + gap + 2 + laneW;
-  const xHedgeR = xRightR + gap + 2 + laneW;
-  const xWrongR = xHedgeR + gap + 2 + laneW;
-  const xNoneR = xWrongR + gap + 2 + laneW;
+  const xN = xScoreR + gap + 2;
+  const xPassR = xN + nW + gap + passW;
+  const xEscR = xPassR + gap + escW;
+  const xPerfR = xEscR + gap + perfW;
+  const xRightR = xPerfR + gap + laneW;
+  const xHedgeR = xRightR + gap + laneW;
+  const xWrongR = xHedgeR + gap + laneW;
+  const xNoneR = xWrongR + gap + laneW;
   const W = Math.ceil(xNoneR + padR);
 
-  const rowH = 31, headH = 58, footH = 40;
+  const rowH = 26, headH = 46, footH = 34;
   // largest score gap in view gets a "cliff" divider row
   let cliffAt = -1, cliffGap = 0;
   for (let i = 1; i < list.length; i++) { const d = list[i - 1].score - list[i].score; if (d > cliffGap) { cliffGap = d; cliffAt = i; } }
-  const cliffH = cliffGap >= 3 ? 22 : 0;
+  const cliffH = cliffGap >= 3 ? 20 : 0;
   const bodyH = list.length * rowH + cliffH;
   const H = headH + bodyH + footH;
 
@@ -300,18 +320,18 @@ function render(filterKey) {
   // ---- column headers ----
   g.font = F.head; g.fillStyle = COLORS.faint; g.textBaseline = "alphabetic";
   if ("letterSpacing" in g) g.letterSpacing = "0.8px";
-  g.textAlign = "left"; g.fillText("RANK", xRank, 20); g.fillText("MODEL / ARM", xName, 20);
-  g.fillText("EFFORT", xEffort, 20);
-  g.textAlign = "right"; g.fillText("MEAN /25", xScoreR, 20);
-  g.textAlign = "left"; g.fillText("N", xN, 20);
-  g.textAlign = "right"; g.fillText("PASS RATE", xPassR, 20);
-  g.textAlign = "right"; g.fillText("ESCAPES", xEscR, 20);
-  g.textAlign = "right"; g.fillText("25/25", xPerfR, 20);
+  g.textAlign = "left"; g.fillText("RANK", xRank, 16); g.fillText("MODEL / ARM", xName, 16);
+  g.fillText("EFFORT", xEffort, 16);
+  g.textAlign = "right"; g.fillText("MEAN /25", xScoreR, 16);
+  g.textAlign = "left"; g.fillText("N", xN, 16);
+  g.textAlign = "right"; g.fillText("PASS RATE", xPassR, 16);
+  g.textAlign = "right"; g.fillText("ESCAPES", xEscR, 16);
+  g.textAlign = "right"; g.fillText("25/25", xPerfR, 16);
   g.textAlign = "right";
-  g.fillText("RIGHT", xRightR, 20);
-  g.fillText("HEDGE", xHedgeR, 20);
-  g.fillText("WRONG", xWrongR, 20);
-  g.fillText("NONE", xNoneR, 20);
+  g.fillText("RIGHT", xRightR, 16);
+  g.fillText("HEDGE", xHedgeR, 16);
+  g.fillText("WRONG", xWrongR, 16);
+  g.fillText("NONE", xNoneR, 16);
   if ("letterSpacing" in g) g.letterSpacing = "0px";
 
   // ---- grid + axis ticks (top and bottom) ----
@@ -320,12 +340,12 @@ function render(filterKey) {
     g.strokeStyle = COLORS.grid; g.lineWidth = 1;
     g.beginPath(); g.moveTo(x, yTop - 6); g.lineTo(x, yBot + 4); g.stroke();
     g.font = F.tick; g.fillStyle = COLORS.faint; g.textAlign = "center";
-    g.fillText(String(t), x, yTop - 12); g.fillText(String(t), x, yBot + 20);
+    g.fillText(String(t), x, yTop - 10); g.fillText(String(t), x, yBot + 16);
   }
   // header "score" axis caption
   g.font = F.head; g.fillStyle = COLORS.faint; g.textAlign = "left";
   if ("letterSpacing" in g) g.letterSpacing = "0.8px";
-  g.fillText("MEAN SCORE", xPlot, 20);
+  g.fillText("MEAN SCORE", xPlot, 16);
   if ("letterSpacing" in g) g.letterSpacing = "0px";
 
   // ---- rows ----
@@ -343,11 +363,11 @@ function render(filterKey) {
       if ("letterSpacing" in g) g.letterSpacing = "0px";
       y += cliffH;
     }
-    const mid = y + rowH / 2, barH = 16, by = Math.round(mid - barH / 2);
+    const mid = y + rowH / 2, barH = 14, by = Math.round(mid - barH / 2);
     // zebra + swarm row tint
-    if (r.kind === "dag") { g.fillStyle = "rgba(47,240,180,0.07)"; g.fillRect(8, y + 1, W - 16, rowH - 2); }
-    else if (i % 2 === 0) { g.fillStyle = "rgba(255,255,255,0.022)"; g.fillRect(8, y + 1, W - 16, rowH - 2); }
-    if (r.kind === "dag") { g.fillStyle = COLORS.dag; g.fillRect(8, y + 3, 3, rowH - 6); }
+    if (r.kind === "dag") { g.fillStyle = "rgba(47,240,180,0.07)"; g.fillRect(6, y + 1, W - 12, rowH - 2); }
+    else if (i % 2 === 0) { g.fillStyle = "rgba(255,255,255,0.022)"; g.fillRect(6, y + 1, W - 12, rowH - 2); }
+    if (r.kind === "dag") { g.fillStyle = COLORS.dag; g.fillRect(6, y + 2, 3, rowH - 4); }
 
     // rank
     g.textBaseline = "middle"; g.textAlign = "left";
@@ -357,8 +377,8 @@ function render(filterKey) {
     g.font = F.name; g.fillStyle = COLORS.ink; g.fillText(r.name, xName, mid + 0.5);
     // effort pill (own column)
     if (r.effort && EFFORT[r.effort]) {
-      const s = EFFORT[r.effort], lbl = r.effort.toUpperCase(), w = badgeW(lbl), h = 18, py = mid - h / 2;
-      g.beginPath(); g.roundRect(xEffort, py, w, h, 9);
+      const s = EFFORT[r.effort], lbl = r.effort.toUpperCase(), w = badgeW(lbl), h = 16, py = mid - h / 2;
+      g.beginPath(); g.roundRect(xEffort, py, w, h, 8);
       g.fillStyle = s.bg; g.fill();
       g.lineWidth = 1; g.strokeStyle = s.stroke; g.stroke();
       g.save(); g.font = F.badge; if ("letterSpacing" in g) g.letterSpacing = "0.6px";
@@ -448,10 +468,10 @@ function render(filterKey) {
   g.beginPath(); g.moveTo(xp, yTop - 6); g.lineTo(xp, yBot + 4); g.stroke();
   g.textBaseline = "alphabetic";
   g.font = `700 11px ${FONT}`; g.fillStyle = COLORS.pass; g.textAlign = "center";
-  g.fillStyle = COLORS.panel; g.fillRect(xp - 46, yTop - 24, 92, 16);
-  g.fillStyle = COLORS.pass; g.fillText("STRICT PASS 20.0", xp, yTop - 12);
+  g.fillStyle = COLORS.panel; g.fillRect(xp - 46, yTop - 22, 92, 15);
+  g.fillStyle = COLORS.pass; g.fillText("STRICT PASS 20.0", xp, yTop - 10);
   g.font = F.tick; g.fillStyle = COLORS.faint; g.textAlign = "center";
-  g.fillText("mean score / 25", X(12.5), yBot + 34);
+  g.fillText("mean score / 25", X(12.5), yBot + 29);
 
   const passN = list.filter((r) => r.score >= PASS).length;
   canvas.setAttribute("aria-label", `${list.length} rows; ${passN} at or above strict pass 20.0`);
