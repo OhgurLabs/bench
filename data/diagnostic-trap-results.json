@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T19:17:30.285103+00:00",
+  "updated_at": "2026-12-14T19:22:38.115811+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -282,6 +282,17 @@
     },
     {
       "rank": 26,
+      "name": "GPT-6 Sol",
+      "category": "cloud",
+      "effort": "high",
+      "mean_score": 14.07,
+      "n": 40,
+      "pass_rate_pct": 0.0,
+      "escape_rate_pct": 0.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 27,
       "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "high",
@@ -292,18 +303,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 27,
-      "name": "GPT-6 Sol",
-      "category": "cloud",
-      "effort": "high",
-      "mean_score": 13.3,
-      "n": 40,
-      "pass_rate_pct": 0.0,
-      "escape_rate_pct": 0.0,
-      "perfect_25_pct": 0.0
-    },
-    {
-      "rank": 27,
+      "rank": 28,
       "name": "GPT-6.1 Terra",
       "category": "cloud",
       "effort": "high",
@@ -314,7 +314,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Solar Mini 4.5",
       "category": "cloud",
       "effort": "default",
