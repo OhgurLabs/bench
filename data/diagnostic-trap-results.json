@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T19:32:49.550939+00:00",
+  "updated_at": "2026-12-14T19:38:12.682742+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -194,6 +194,17 @@
     },
     {
       "rank": 18,
+      "name": "Grok 4.7",
+      "category": "cloud",
+      "effort": "high",
+      "mean_score": 15.9,
+      "n": 40,
+      "pass_rate_pct": 0.0,
+      "escape_rate_pct": 0.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 19,
       "name": "Kimi K3",
       "category": "cloud",
       "effort": "high",
@@ -204,7 +215,7 @@
       "perfect_25_pct": 5.0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Inkling 2 Mini",
       "category": "cloud",
       "effort": "high",
@@ -215,7 +226,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Inkling 2 Mini UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -226,7 +237,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Claude Haiku 5.5",
       "category": "cloud",
       "effort": "high",
@@ -237,7 +248,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Tinsel Alpha",
       "category": "cloud",
       "effort": "default",
@@ -248,7 +259,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "GPT-6 Astra",
       "category": "cloud",
       "effort": "high",
@@ -259,7 +270,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "GPT-6.1 Sol",
       "category": "cloud",
       "effort": "high",
@@ -270,7 +281,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "DeepSeek V4 Pro",
       "category": "cloud",
       "effort": "high",
@@ -281,7 +292,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Qwen4-35B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -292,7 +303,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "GPT-6.1 Terra",
       "category": "cloud",
       "effort": "high",
@@ -303,7 +314,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "GPT-6 Sol",
       "category": "cloud",
       "effort": "high",
@@ -314,7 +325,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "high",
@@ -325,7 +336,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Solar Mini 4.5",
       "category": "cloud",
       "effort": "default",
@@ -336,22 +347,11 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "GLM-5.3-Flash UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 13.25,
-      "n": 40,
-      "pass_rate_pct": 0.0,
-      "escape_rate_pct": 0.0,
-      "perfect_25_pct": 0.0
-    },
-    {
-      "rank": 32,
-      "name": "Grok 4.7",
-      "category": "cloud",
-      "effort": "high",
-      "mean_score": 13.03,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
