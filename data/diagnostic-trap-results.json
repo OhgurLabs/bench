@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T17:26:33.804728+00:00",
+  "updated_at": "2026-12-14T17:31:48.805007+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -326,6 +326,17 @@
     },
     {
       "rank": 30,
+      "name": "GLM-5.3-Flash UD-Q4_K_XL",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 13.25,
+      "n": 40,
+      "pass_rate_pct": 0.0,
+      "escape_rate_pct": 0.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 31,
       "name": "Claude Haiku 5.5",
       "category": "cloud",
       "effort": "high",
@@ -336,7 +347,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Grok 4.7",
       "category": "cloud",
       "effort": "high",
@@ -347,7 +358,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "GPT-5.6 Luna",
       "category": "cloud",
       "effort": "high",
@@ -358,22 +369,11 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "GPT-6 Luna",
       "category": "cloud",
       "effort": "high",
       "mean_score": 12.5,
-      "n": 40,
-      "pass_rate_pct": 0.0,
-      "escape_rate_pct": 0.0,
-      "perfect_25_pct": 0.0
-    },
-    {
-      "rank": 34,
-      "name": "GLM-5.3-Flash UD-Q4_K_XL",
-      "category": "local",
-      "effort": "xhigh",
-      "mean_score": 12.2,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
