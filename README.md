@@ -30,9 +30,9 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #11 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
 | #12 | DeepSeek V4.1 Flash 1017 | high | 16.82 | 40 | 32.5% | 32.5% | 0.0% |
 | #13 | Claude Sonnet 5.5 | high | 16.73 | 40 | 27.5% | 25.0% | 2.5% |
-| #14 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
-| #15 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
-| #16 | GPT-6.3 Astra | high | 15.35 | 40 | 0.0% | 0.0% | 0.0% |
+| #14 | GPT-6.3 Astra | high | 16.05 | 40 | 7.5% | 7.5% | 0.0% |
+| #15 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
+| #16 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
 | #17 | Grok 4.6 | high | 15.30 | 40 | 7.5% | 7.5% | 0.0% |
 | #17 | Tinsel Alpha | default | 15.30 | 40 | 2.5% | 0.0% | 0.0% |
 | #19 | Kimi K3 | high | 15.20 | 40 | 15.0% | 15.0% | 5.0% |
