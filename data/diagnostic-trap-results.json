@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T05:33:05.175356+00:00",
+  "updated_at": "2026-12-14T10:38:31.150336+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -18,17 +18,6 @@
     },
     {
       "rank": 2,
-      "name": "MiMo v2.6 Pro",
-      "category": "cloud",
-      "effort": "high",
-      "mean_score": 22.4,
-      "n": 40,
-      "pass_rate_pct": 85.0,
-      "escape_rate_pct": 85.0,
-      "perfect_25_pct": 20.0
-    },
-    {
-      "rank": 3,
       "name": "Gemini 4 Hydrogen",
       "category": "cloud",
       "effort": "high",
@@ -39,7 +28,7 @@
       "perfect_25_pct": 20.0
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "GLM 5.4",
       "category": "cloud",
       "effort": "high",
@@ -50,7 +39,7 @@
       "perfect_25_pct": 47.5
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Claude Opus 5.5",
       "category": "cloud",
       "effort": "high",
@@ -59,6 +48,17 @@
       "pass_rate_pct": 87.5,
       "escape_rate_pct": 87.5,
       "perfect_25_pct": 5.0
+    },
+    {
+      "rank": 5,
+      "name": "MiMo v2.6 Pro",
+      "category": "cloud",
+      "effort": "high",
+      "mean_score": 22.0,
+      "n": 40,
+      "pass_rate_pct": 80.0,
+      "escape_rate_pct": 80.0,
+      "perfect_25_pct": 10.0
     },
     {
       "rank": 6,

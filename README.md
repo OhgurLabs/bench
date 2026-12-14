@@ -18,10 +18,10 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
 | #1 | Claude Opus 5.5 | med | 23.95 | 40 | 95.0% | 95.0% | 47.5% |
-| #2 | MiMo v2.6 Pro | high | 22.40 | 40 | 85.0% | 85.0% | 20.0% |
-| #3 | Gemini 4 Hydrogen | high | 22.38 | 40 | 85.0% | 75.0% | 20.0% |
-| #4 | GLM 5.4 | high | 22.30 | 40 | 77.5% | 77.5% | 47.5% |
-| #5 | Claude Opus 5.5 | high | 22.18 | 40 | 87.5% | 87.5% | 5.0% |
+| #2 | Gemini 4 Hydrogen | high | 22.38 | 40 | 85.0% | 75.0% | 20.0% |
+| #3 | GLM 5.4 | high | 22.30 | 40 | 77.5% | 77.5% | 47.5% |
+| #4 | Claude Opus 5.5 | high | 22.18 | 40 | 87.5% | 87.5% | 5.0% |
+| #5 | MiMo v2.6 Pro | high | 22.00 | 40 | 80.0% | 80.0% | 10.0% |
 | #6 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 19.00 | 40 | 47.5% | 45.0% | 7.5% |
 | #7 | MiniMax 3.1 Flash | high | 18.75 | 40 | 47.5% | 42.5% | 2.5% |
 | #8 | GLM 5.3 | high | 18.18 | 40 | 40.0% | 37.5% | 2.5% |
