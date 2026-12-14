@@ -34,8 +34,8 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #15 | GPT-6.3 Astra | high | 16.05 | 40 | 7.5% | 7.5% | 0.0% |
 | #16 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
 | #17 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
-| #18 | Tinsel Alpha | default | 15.30 | 40 | 2.5% | 0.0% | 0.0% |
-| #19 | Kimi K3 | high | 15.20 | 40 | 15.0% | 15.0% | 5.0% |
+| #18 | Kimi K3 | high | 15.20 | 40 | 15.0% | 15.0% | 5.0% |
+| #19 | Tinsel Alpha | default | 15.15 | 40 | 0.0% | 0.0% | 0.0% |
 | #20 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
 | #21 | Solar Mini 4.5 | default | 14.00 | 40 | 2.5% | 2.5% | 0.0% |
 | #22 | Inkling 2 Mini | high | 13.97 | 40 | 5.0% | 5.0% | 0.0% |
