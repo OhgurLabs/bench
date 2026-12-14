@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T19:38:12.682742+00:00",
+  "updated_at": "2026-12-14T19:43:34.538533+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -362,7 +362,7 @@
       "name": "GPT-5.6 Luna",
       "category": "cloud",
       "effort": "high",
-      "mean_score": 12.95,
+      "mean_score": 13.2,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,

@@ -49,7 +49,7 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #30 | GPT-6.2 Sol | high | 13.85 | 40 | 0.0% | 0.0% | 0.0% |
 | #31 | Solar Mini 4.5 | default | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
 | #32 | GLM-5.3-Flash UD-Q4_K_XL | xhigh | 13.25 | 40 | 0.0% | 0.0% | 0.0% |
-| #33 | GPT-5.6 Luna | high | 12.95 | 40 | 0.0% | 0.0% | 0.0% |
+| #33 | GPT-5.6 Luna | high | 13.20 | 40 | 0.0% | 0.0% | 0.0% |
 | #34 | GPT-6 Luna | high | 12.50 | 40 | 0.0% | 0.0% | 0.0% |
 | #35 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 12.07 | 40 | 0.0% | 0.0% | 0.0% |
 | #36 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.93 | 40 | 2.5% | 2.5% | 0.0% |
