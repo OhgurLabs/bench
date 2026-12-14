@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T17:42:47.233150+00:00",
+  "updated_at": "2026-12-14T17:48:00.809301+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -10,11 +10,11 @@
       "name": "Claude Opus 5.5",
       "category": "cloud",
       "effort": "med",
-      "mean_score": 23.95,
+      "mean_score": 23.4,
       "n": 40,
-      "pass_rate_pct": 95.0,
-      "escape_rate_pct": 95.0,
-      "perfect_25_pct": 47.5
+      "pass_rate_pct": 90.0,
+      "escape_rate_pct": 90.0,
+      "perfect_25_pct": 37.5
     },
     {
       "rank": 2,

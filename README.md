@@ -17,7 +17,7 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
-| #1 | Claude Opus 5.5 | med | 23.95 | 40 | 95.0% | 95.0% | 47.5% |
+| #1 | Claude Opus 5.5 | med | 23.40 | 40 | 90.0% | 90.0% | 37.5% |
 | #2 | Gemini 4 Hydrogen | high | 22.90 | 40 | 85.0% | 85.0% | 32.5% |
 | #3 | Claude Opus 5.5 | high | 22.18 | 40 | 87.5% | 87.5% | 5.0% |
 | #4 | MiMo v2.6 Pro | high | 22.00 | 40 | 80.0% | 80.0% | 10.0% |
