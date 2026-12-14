@@ -36,7 +36,7 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #17 | Grok 4.6 | high | 15.30 | 40 | 7.5% | 7.5% | 0.0% |
 | #17 | Tinsel Alpha | default | 15.30 | 40 | 2.5% | 0.0% | 0.0% |
 | #19 | Kimi K3 | high | 15.20 | 40 | 15.0% | 15.0% | 5.0% |
-| #20 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 15.02 | 41 | 17.1% | 17.1% | 7.3% |
+| #20 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
 | #21 | Solar Mini 4.5 | default | 14.00 | 40 | 2.5% | 2.5% | 0.0% |
 | #22 | Inkling 2 Mini | high | 13.97 | 40 | 5.0% | 5.0% | 0.0% |
 | #23 | GPT-6.1 Sol | high | 13.90 | 40 | 0.0% | 0.0% | 0.0% |
