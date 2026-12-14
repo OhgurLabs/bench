@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T21:05:05.129040+00:00",
+  "updated_at": "2026-12-14T21:09:50.164968+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -381,17 +381,6 @@
     },
     {
       "rank": 35,
-      "name": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
-      "category": "local",
-      "effort": "xhigh",
-      "mean_score": 11.93,
-      "n": 40,
-      "pass_rate_pct": 2.5,
-      "escape_rate_pct": 2.5,
-      "perfect_25_pct": 0.0
-    },
-    {
-      "rank": 36,
       "name": "Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf",
       "category": "local",
       "effort": "xhigh",
@@ -402,11 +391,22 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Qwopus3.6-27B-v2-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
       "mean_score": 11.75,
+      "n": 40,
+      "pass_rate_pct": 0.0,
+      "escape_rate_pct": 0.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 37,
+      "name": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 11.28,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
