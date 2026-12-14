@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T19:12:27.209448+00:00",
+  "updated_at": "2026-12-14T19:17:30.285103+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -183,6 +183,17 @@
     },
     {
       "rank": 17,
+      "name": "Meta Muse Spark 1.3",
+      "category": "cloud",
+      "effort": "high",
+      "mean_score": 15.95,
+      "n": 40,
+      "pass_rate_pct": 0.0,
+      "escape_rate_pct": 0.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 18,
       "name": "Kimi K3",
       "category": "cloud",
       "effort": "high",
@@ -193,7 +204,7 @@
       "perfect_25_pct": 5.0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Inkling 2 Mini",
       "category": "cloud",
       "effort": "high",
@@ -204,7 +215,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Inkling 2 Mini UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -215,7 +226,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Tinsel Alpha",
       "category": "cloud",
       "effort": "default",
@@ -226,7 +237,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "GPT-6 Astra",
       "category": "cloud",
       "effort": "high",
@@ -237,7 +248,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "GPT-6.1 Sol",
       "category": "cloud",
       "effort": "high",
@@ -248,7 +259,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "DeepSeek V4 Pro",
       "category": "cloud",
       "effort": "high",
@@ -259,7 +270,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Qwen4-35B-A3B UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -270,22 +281,11 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "GPT-6.2 Sol",
       "category": "cloud",
       "effort": "high",
       "mean_score": 13.85,
-      "n": 40,
-      "pass_rate_pct": 0.0,
-      "escape_rate_pct": 0.0,
-      "perfect_25_pct": 0.0
-    },
-    {
-      "rank": 26,
-      "name": "Meta Muse Spark 1.3",
-      "category": "cloud",
-      "effort": "high",
-      "mean_score": 13.57,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
