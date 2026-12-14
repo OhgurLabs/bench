@@ -57,5 +57,5 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #38 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.07 | 40 | 0.0% | 0.0% | 0.0% |
 | #39 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
 | #40 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #41 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.90 | 40 | 0.0% | 0.0% | 0.0% |
+| #41 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |
 | #42 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 8.00 | 40 | 0.0% | 0.0% | 0.0% |
