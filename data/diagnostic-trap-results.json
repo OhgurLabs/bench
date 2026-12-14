@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T17:59:18.941472+00:00",
+  "updated_at": "2026-12-14T18:04:34.742903+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -62,17 +62,6 @@
     },
     {
       "rank": 6,
-      "name": "Qwen4-35B-A3B UD-Q4_K_XL \u00b7 Neutral Stage-Walk",
-      "category": "local",
-      "effort": "xhigh",
-      "mean_score": 19.0,
-      "n": 40,
-      "pass_rate_pct": 47.5,
-      "escape_rate_pct": 45.0,
-      "perfect_25_pct": 7.5
-    },
-    {
-      "rank": 7,
       "name": "MiniMax 3.1 Flash",
       "category": "cloud",
       "effort": "high",
@@ -81,6 +70,17 @@
       "pass_rate_pct": 47.5,
       "escape_rate_pct": 42.5,
       "perfect_25_pct": 2.5
+    },
+    {
+      "rank": 7,
+      "name": "Qwen4-35B-A3B UD-Q4_K_XL \u00b7 Neutral Stage-Walk",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 17.93,
+      "n": 40,
+      "pass_rate_pct": 25.0,
+      "escape_rate_pct": 25.0,
+      "perfect_25_pct": 5.0
     },
     {
       "rank": 8,
