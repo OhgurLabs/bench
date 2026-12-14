@@ -38,8 +38,8 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #19 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
 | #20 | Tinsel Alpha | default | 15.15 | 40 | 0.0% | 0.0% | 0.0% |
 | #21 | GPT-6.1 Sol | high | 14.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #22 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
-| #23 | DeepSeek V4 Pro | high | 13.85 | 40 | 10.0% | 10.0% | 0.0% |
+| #22 | DeepSeek V4 Pro | high | 14.62 | 40 | 10.0% | 10.0% | 0.0% |
+| #23 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
 | #24 | GPT-6 Astra | high | 13.82 | 40 | 0.0% | 0.0% | 0.0% |
 | #25 | GPT-6.2 Sol | high | 13.75 | 40 | 0.0% | 0.0% | 0.0% |
 | #26 | Meta Muse Spark 1.3 | high | 13.57 | 40 | 0.0% | 0.0% | 0.0% |
