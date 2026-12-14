@@ -28,13 +28,13 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #9 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 17.93 | 40 | 25.0% | 25.0% | 5.0% |
 | #10 | DeepSeek V4.1 Flash 1017 | high | 17.55 | 40 | 32.5% | 32.5% | 5.0% |
 | #11 | DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0) | xhigh | 17.48 | 40 | 32.5% | 32.5% | 0.0% |
-| #12 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
-| #13 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
-| #14 | GPT-6.3 Astra | high | 16.05 | 40 | 7.5% | 7.5% | 0.0% |
-| #15 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
-| #16 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
-| #17 | Grok 4.6 | high | 15.30 | 40 | 7.5% | 7.5% | 0.0% |
-| #17 | Tinsel Alpha | default | 15.30 | 40 | 2.5% | 0.0% | 0.0% |
+| #11 | Grok 4.6 | high | 17.48 | 40 | 20.0% | 20.0% | 0.0% |
+| #13 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
+| #14 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
+| #15 | GPT-6.3 Astra | high | 16.05 | 40 | 7.5% | 7.5% | 0.0% |
+| #16 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
+| #17 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
+| #18 | Tinsel Alpha | default | 15.30 | 40 | 2.5% | 0.0% | 0.0% |
 | #19 | Kimi K3 | high | 15.20 | 40 | 15.0% | 15.0% | 5.0% |
 | #20 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
 | #21 | Solar Mini 4.5 | default | 14.00 | 40 | 2.5% | 2.5% | 0.0% |

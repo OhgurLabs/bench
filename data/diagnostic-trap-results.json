@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T18:25:42.380203+00:00",
+  "updated_at": "2026-12-14T18:30:55.327452+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -127,7 +127,18 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 12,
+      "rank": 11,
+      "name": "Grok 4.6",
+      "category": "cloud",
+      "effort": "high",
+      "mean_score": 17.48,
+      "n": 40,
+      "pass_rate_pct": 20.0,
+      "escape_rate_pct": 20.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 13,
       "name": "GLM 5.3",
       "category": "cloud",
       "effort": "high",
@@ -138,7 +149,7 @@
       "perfect_25_pct": 2.5
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Qwen3.8-Flash-Next UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -149,7 +160,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "GPT-6.3 Astra",
       "category": "cloud",
       "effort": "high",
@@ -160,7 +171,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Qwen3.8-Flash-Next UD-Q6_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -171,7 +182,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Inkling 2 Mini UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -182,18 +193,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 17,
-      "name": "Grok 4.6",
-      "category": "cloud",
-      "effort": "high",
-      "mean_score": 15.3,
-      "n": 40,
-      "pass_rate_pct": 7.5,
-      "escape_rate_pct": 7.5,
-      "perfect_25_pct": 0.0
-    },
-    {
-      "rank": 17,
+      "rank": 18,
       "name": "Tinsel Alpha",
       "category": "cloud",
       "effort": "default",
