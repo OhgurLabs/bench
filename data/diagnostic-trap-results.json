@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T18:07:26.455055+00:00",
+  "updated_at": "2026-12-14T18:10:00.632991+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -65,11 +65,11 @@
       "name": "MiniMax 3.1 Flash",
       "category": "cloud",
       "effort": "high",
-      "mean_score": 18.75,
+      "mean_score": 19.73,
       "n": 40,
       "pass_rate_pct": 47.5,
-      "escape_rate_pct": 42.5,
-      "perfect_25_pct": 2.5
+      "escape_rate_pct": 47.5,
+      "perfect_25_pct": 17.5
     },
     {
       "rank": 7,

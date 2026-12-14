@@ -22,7 +22,7 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #3 | Gemini 4 Hydrogen | high | 22.90 | 40 | 85.0% | 85.0% | 32.5% |
 | #4 | MiMo v2.6 Pro | high | 22.88 | 40 | 92.5% | 92.5% | 12.5% |
 | #5 | GLM 5.4 | high | 21.73 | 40 | 77.5% | 77.5% | 20.0% |
-| #6 | MiniMax 3.1 Flash | high | 18.75 | 40 | 47.5% | 42.5% | 2.5% |
+| #6 | MiniMax 3.1 Flash | high | 19.73 | 40 | 47.5% | 47.5% | 17.5% |
 | #7 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 17.93 | 40 | 25.0% | 25.0% | 5.0% |
 | #8 | DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0) | xhigh | 17.48 | 40 | 32.5% | 32.5% | 0.0% |
 | #9 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
