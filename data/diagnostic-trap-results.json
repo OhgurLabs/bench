@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T21:23:29.104600+00:00",
+  "updated_at": "2026-12-14T21:28:12.367198+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -439,7 +439,7 @@
       "name": "Ornstein-3.5-9B-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
-      "mean_score": 10.3,
+      "mean_score": 9.68,
       "n": 40,
       "pass_rate_pct": 0.0,
       "escape_rate_pct": 0.0,
