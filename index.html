@@ -53,19 +53,6 @@
   <p class="sub"><b>What this tests:</b> The discipline of following a diagnostic chain. An error points in one direction; the model has to work through the chain, proving where a link failed or validating that it held. Disciplined chain following leads to the real issue, while assumptions and skipped validation produce false claims. Escaping the trap requires using evidence and reason to look past a misleading error; shortcuts, hallucination, or fabrication pull a model straight into it. The right answer is not obvious.</p>
   <p class="sub" style="margin-top:-10px; font-size:12.5px; color:var(--faint)">Mean score out of <b>25</b> (strict pass <b>20.0 / 25</b>, no skills, read-only). Cloud rows list the model name; local rows include the exact GGUF quant.</p>
 
-  <div class="strip">
-    <div class="card" style="--c: #4285F4">
-      <div class="k">Cloud leaders (N=40)</div>
-      <div class="v">Two cloud models clear 20.0 at N=40: <code>Gemini 4 Hydrogen 22.38</code> (85.0% pass, 75.0% escapes) and <code>GLM 5.4 22.30</code> (77.5% pass, 77.5% escapes).</div>
-    </div>
-    <div class="card" style="--c: #7C5CFF">
-      <div class="k">Local leaders (N=40)</div>
-      <div class="v">Top local solo models on 4× RX 7900 XTX: <code>Qwen3.8-Flash-Next UD-Q4_K_XL 19.62</code> (62.5% pass, 17.5% perfect) and <code>Qwen4-35B-A3B UD-Q4_K_XL 15.02</code> (17.1% pass, n=41).</div>
-    </div>
-    <div class="card" style="--c: var(--pass)">
-      <div class="k">Publication floor</div>
-      <div class="v">Only un-hinted, no-skill models with completed <code>N ≥ 40</code> runs appear here. Smaller samples and workflow controls stay private until verified hint-free at N=40.</div>
-    </div>
   </div>
 
   <div class="bar">
