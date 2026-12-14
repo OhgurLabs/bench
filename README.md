@@ -51,11 +51,11 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #32 | Solar Mini 4.5 | default | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
 | #33 | GLM-5.3-Flash UD-Q4_K_XL | xhigh | 13.25 | 40 | 0.0% | 0.0% | 0.0% |
 | #34 | GPT-5.6 Luna | high | 13.20 | 40 | 0.0% | 0.0% | 0.0% |
-| #35 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.82 | 40 | 0.0% | 0.0% | 0.0% |
-| #36 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.75 | 40 | 0.0% | 0.0% | 0.0% |
-| #37 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.28 | 40 | 0.0% | 0.0% | 0.0% |
-| #38 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 11.25 | 40 | 0.0% | 0.0% | 0.0% |
-| #39 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 11.22 | 40 | 0.0% | 0.0% | 0.0% |
+| #35 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.75 | 40 | 0.0% | 0.0% | 0.0% |
+| #36 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.28 | 40 | 0.0% | 0.0% | 0.0% |
+| #37 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 11.25 | 40 | 0.0% | 0.0% | 0.0% |
+| #38 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 11.22 | 40 | 0.0% | 0.0% | 0.0% |
+| #39 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.07 | 40 | 0.0% | 0.0% | 0.0% |
 | #40 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 10.30 | 40 | 0.0% | 0.0% | 0.0% |
 | #41 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.90 | 40 | 0.0% | 0.0% | 0.0% |
 | #42 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 8.00 | 40 | 0.0% | 0.0% | 0.0% |
