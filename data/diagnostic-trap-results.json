@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-14T16:41:54.004360+00:00",
+  "updated_at": "2026-12-14T16:54:28.646000+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
   "count": 42,
@@ -95,6 +95,17 @@
     },
     {
       "rank": 9,
+      "name": "DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0)",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 17.48,
+      "n": 40,
+      "pass_rate_pct": 32.5,
+      "escape_rate_pct": 32.5,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 10,
       "name": "Cursor Composer 2.5",
       "category": "cloud",
       "effort": "high",
@@ -105,7 +116,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Qwen3.8-Flash-Next UD-Q4_K_XL",
       "category": "local",
       "effort": "xhigh",
@@ -116,7 +127,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "DeepSeek V4.1 Flash 1017",
       "category": "cloud",
       "effort": "high",
@@ -127,7 +138,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Claude Sonnet 5.5",
       "category": "cloud",
       "effort": "high",
@@ -136,17 +147,6 @@
       "pass_rate_pct": 27.5,
       "escape_rate_pct": 25.0,
       "perfect_25_pct": 2.5
-    },
-    {
-      "rank": 13,
-      "name": "DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0)",
-      "category": "local",
-      "effort": "xhigh",
-      "mean_score": 16.48,
-      "n": 40,
-      "pass_rate_pct": 32.5,
-      "escape_rate_pct": 32.5,
-      "perfect_25_pct": 0.0
     },
     {
       "rank": 14,
