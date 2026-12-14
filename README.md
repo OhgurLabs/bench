@@ -23,13 +23,13 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #4 | MiMo v2.6 Pro | high | 22.88 | 40 | 92.5% | 92.5% | 12.5% |
 | #5 | GLM 5.4 | high | 21.73 | 40 | 77.5% | 77.5% | 20.0% |
 | #6 | MiniMax 3.1 Flash | high | 19.73 | 40 | 47.5% | 47.5% | 17.5% |
-| #7 | Cursor Composer 2.5 | high | 18.15 | 40 | 30.0% | 30.0% | 2.5% |
-| #8 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 17.93 | 40 | 25.0% | 25.0% | 5.0% |
-| #9 | DeepSeek V4.1 Flash 1017 | high | 17.55 | 40 | 32.5% | 32.5% | 5.0% |
-| #10 | DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0) | xhigh | 17.48 | 40 | 32.5% | 32.5% | 0.0% |
-| #11 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
-| #12 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
-| #13 | Claude Sonnet 5.5 | high | 16.73 | 40 | 27.5% | 25.0% | 2.5% |
+| #7 | Claude Sonnet 5.5 | high | 19.18 | 40 | 40.0% | 40.0% | 2.5% |
+| #8 | Cursor Composer 2.5 | high | 18.15 | 40 | 30.0% | 30.0% | 2.5% |
+| #9 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 17.93 | 40 | 25.0% | 25.0% | 5.0% |
+| #10 | DeepSeek V4.1 Flash 1017 | high | 17.55 | 40 | 32.5% | 32.5% | 5.0% |
+| #11 | DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0) | xhigh | 17.48 | 40 | 32.5% | 32.5% | 0.0% |
+| #12 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
+| #13 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
 | #14 | GPT-6.3 Astra | high | 16.05 | 40 | 7.5% | 7.5% | 0.0% |
 | #15 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
 | #16 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
