@@ -24,8 +24,8 @@ Updated `2026-12-14` · `42` evaluated arms · Full machine-readable data in [`d
 | #5 | GLM 5.4 | high | 21.73 | 40 | 77.5% | 77.5% | 20.0% |
 | #6 | Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk | xhigh | 19.00 | 40 | 47.5% | 45.0% | 7.5% |
 | #7 | MiniMax 3.1 Flash | high | 18.75 | 40 | 47.5% | 42.5% | 2.5% |
-| #8 | GLM 5.3 | high | 18.18 | 40 | 40.0% | 37.5% | 2.5% |
-| #9 | DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0) | xhigh | 17.48 | 40 | 32.5% | 32.5% | 0.0% |
+| #8 | DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0) | xhigh | 17.48 | 40 | 32.5% | 32.5% | 0.0% |
+| #9 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
 | #10 | Cursor Composer 2.5 | high | 16.95 | 40 | 20.0% | 15.0% | 0.0% |
 | #11 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
 | #12 | DeepSeek V4.1 Flash 1017 | high | 16.82 | 40 | 32.5% | 32.5% | 0.0% |
