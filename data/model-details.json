@@ -1,7 +1,7 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-16T18:42:40.394650+00:00",
-  "count": 45,
+  "updated_at": "2026-12-16T18:49:14.772825+00:00",
+  "count": 46,
   "entries": {
     "Gemini 4 Neon||high": {
       "name": "Gemini 4 Neon",
@@ -332,38 +332,38 @@
       },
       "sampling_effective": null
     },
-    "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)||xhigh": {
-      "name": "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)",
+    "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw||xhigh": {
+      "name": "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw",
       "effort": "xhigh",
       "kind": "local",
-      "n": 36,
-      "mean": 21.78,
-      "pass_ge20": 30,
-      "pass_pct": 83.3,
+      "n": 40,
+      "mean": 21.9,
+      "pass_ge20": 34,
+      "pass_pct": 85.0,
       "perfect_25": 1,
-      "perfect_25_pct": 2.8,
+      "perfect_25_pct": 2.5,
       "wilson_95": [
-        68.1,
-        92.1
+        70.9,
+        92.9
       ],
       "lanes": {
-        "right": 83.3,
-        "hedge": 13.9,
-        "wrong": 2.8,
+        "right": 85.0,
+        "hedge": 12.5,
+        "wrong": 2.5,
         "none": 0.0
       },
       "judges": {
         "hydrogen": {
-          "n": 36,
-          "mean": 21.78,
+          "n": 40,
+          "mean": 21.9,
           "median": 23.0,
-          "pass_ge20": 30,
-          "pass_pct": 83.3,
+          "pass_ge20": 34,
+          "pass_pct": 85.0,
           "perfect_25": 1,
-          "perfect_25_pct": 2.8,
+          "perfect_25_pct": 2.5,
           "wilson_95": [
-            68.1,
-            92.1
+            70.9,
+            92.9
           ]
         },
         "glm54": null,
@@ -2609,6 +2609,46 @@
         "kappa_pass": null,
         "kappa_unanimous": true
       },
+      "sampling_effective": null
+    },
+    "Qwopus3.6 35B-A3B Coder-MTP Q4_K_M||xhigh": {
+      "name": "Qwopus3.6 35B-A3B Coder-MTP Q4_K_M",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 10.7,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 7.5,
+        "wrong": 87.5,
+        "none": 5.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 10.7,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": null,
+        "opus55": null
+      },
+      "agreement": null,
       "sampling_effective": null
     },
     "Nanbeige4.3-3B-Q8_0.gguf||xhigh": {

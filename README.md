@@ -13,7 +13,7 @@ Live interactive leaderboard: **[https://bench.ohgur.net](https://bench.ohgur.ne
 - **Sample floor:** Only completed `N >= 40` runs are published on this public leaderboard. Smaller runs and exploratory workflow controls stay archived internally until verified at `N >= 40`.
 - **Sealed evaluation:** The underlying scenario, logs, and grading rubric stay private to prevent dataset contamination and overfitting. Only verified benchmark results are published here.
 
-Updated `2026-12-16` · `45` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
+Updated `2026-12-16` · `46` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
 
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Updated `2026-12-16` · `45` evaluated arms · Full machine-readable data in [`d
 | #3 | Claude Opus 5.5 | high | 23.00 | 40 | 87.5% | 87.5% | 20.0% |
 | #4 | Gemini 4 Hydrogen | high | 22.90 | 40 | 85.0% | 85.0% | 32.5% |
 | #5 | MiMo v2.6 Pro | high | 22.88 | 40 | 92.5% | 92.5% | 12.5% |
-| #6 | DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim) | xhigh | 21.78 | 36 | 83.3% | 83.3% | 2.8% |
+| #6 | DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw | xhigh | 21.90 | 40 | 85.0% | 85.0% | 2.5% |
 | #7 | GLM 5.4 | high | 21.73 | 40 | 77.5% | 77.5% | 20.0% |
 | #8 | MiniMax 3.1 Flash | high | 19.73 | 40 | 47.5% | 47.5% | 17.5% |
 | #9 | Claude Sonnet 5.5 | high | 19.18 | 40 | 40.0% | 40.0% | 2.5% |
@@ -58,7 +58,8 @@ Updated `2026-12-16` · `45` evaluated arms · Full machine-readable data in [`d
 | #39 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 11.22 | 40 | 0.0% | 0.0% | 0.0% |
 | #40 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.18 | 40 | 0.0% | 0.0% | 0.0% |
 | #41 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.07 | 40 | 0.0% | 0.0% | 0.0% |
-| #42 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #43 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 9.72 | 40 | 0.0% | 0.0% | 0.0% |
-| #44 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #45 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |
+| #42 | Qwopus3.6 35B-A3B Coder-MTP Q4_K_M | xhigh | 10.70 | 40 | 0.0% | 0.0% | 0.0% |
+| #43 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #44 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 9.72 | 40 | 0.0% | 0.0% | 0.0% |
+| #45 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #46 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |

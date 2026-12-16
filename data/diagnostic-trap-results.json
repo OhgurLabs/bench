@@ -1,9 +1,9 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-16T18:42:40.394650+00:00",
+  "updated_at": "2026-12-16T18:49:14.772825+00:00",
   "max_score": 25.0,
   "strict_pass_threshold": 20.0,
-  "count": 45,
+  "count": 46,
   "entries": [
     {
       "rank": 1,
@@ -62,14 +62,14 @@
     },
     {
       "rank": 6,
-      "name": "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)",
+      "name": "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw",
       "category": "local",
       "effort": "xhigh",
-      "mean_score": 21.78,
-      "n": 36,
-      "pass_rate_pct": 83.3,
-      "escape_rate_pct": 83.3,
-      "perfect_25_pct": 2.8
+      "mean_score": 21.9,
+      "n": 40,
+      "pass_rate_pct": 85.0,
+      "escape_rate_pct": 85.0,
+      "perfect_25_pct": 2.5
     },
     {
       "rank": 7,
@@ -458,6 +458,17 @@
     },
     {
       "rank": 42,
+      "name": "Qwopus3.6 35B-A3B Coder-MTP Q4_K_M",
+      "category": "local",
+      "effort": "xhigh",
+      "mean_score": 10.7,
+      "n": 40,
+      "pass_rate_pct": 0.0,
+      "escape_rate_pct": 0.0,
+      "perfect_25_pct": 0.0
+    },
+    {
+      "rank": 43,
       "name": "Nanbeige4.3-3B-Q8_0.gguf",
       "category": "local",
       "effort": "xhigh",
@@ -468,7 +479,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf",
       "category": "local",
       "effort": "xhigh",
@@ -479,7 +490,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Ornstein-3.5-9B-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
@@ -490,7 +501,7 @@
       "perfect_25_pct": 0.0
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
       "category": "local",
       "effort": "xhigh",
