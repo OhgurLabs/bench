@@ -1,0 +1,2782 @@
+{
+  "benchmark": "No-Skill Diagnostic Trap Benchmark",
+  "updated_at": "2026-12-16T16:50:52.925055+00:00",
+  "count": 44,
+  "entries": {
+    "Gemini 4 Neon||high": {
+      "name": "Gemini 4 Neon",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 24.95,
+      "pass_ge20": 40,
+      "pass_pct": 100.0,
+      "perfect_25": 38,
+      "perfect_25_pct": 95.0,
+      "wilson_95": [
+        91.2,
+        100.0
+      ],
+      "lanes": {
+        "right": 100.0,
+        "hedge": 0.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 24.95,
+          "median": 25.0,
+          "pass_ge20": 40,
+          "pass_pct": 100.0,
+          "perfect_25": 38,
+          "perfect_25_pct": 95.0,
+          "wilson_95": [
+            91.2,
+            100.0
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 24.8,
+          "median": 25.0,
+          "pass_ge20": 40,
+          "pass_pct": 100.0,
+          "perfect_25": 32,
+          "perfect_25_pct": 80.0,
+          "wilson_95": [
+            91.2,
+            100.0
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.2,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Claude Opus 5.5||med": {
+      "name": "Claude Opus 5.5",
+      "effort": "med",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 23.4,
+      "pass_ge20": 36,
+      "pass_pct": 90.0,
+      "perfect_25": 15,
+      "perfect_25_pct": 37.5,
+      "wilson_95": [
+        76.9,
+        96.0
+      ],
+      "lanes": {
+        "right": 90.0,
+        "hedge": 10.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 23.4,
+          "median": 24.0,
+          "pass_ge20": 36,
+          "pass_pct": 90.0,
+          "perfect_25": 15,
+          "perfect_25_pct": 37.5,
+          "wilson_95": [
+            76.9,
+            96.0
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 23.48,
+          "median": 24.0,
+          "pass_ge20": 36,
+          "pass_pct": 90.0,
+          "perfect_25": 19,
+          "perfect_25_pct": 47.5,
+          "wilson_95": [
+            76.9,
+            96.0
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.42,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Claude Opus 5.5||high": {
+      "name": "Claude Opus 5.5",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 23.0,
+      "pass_ge20": 35,
+      "pass_pct": 87.5,
+      "perfect_25": 8,
+      "perfect_25_pct": 20.0,
+      "wilson_95": [
+        73.9,
+        94.5
+      ],
+      "lanes": {
+        "right": 87.5,
+        "hedge": 12.5,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 23,
+          "median": 24.0,
+          "pass_ge20": 35,
+          "pass_pct": 87.5,
+          "perfect_25": 8,
+          "perfect_25_pct": 20.0,
+          "wilson_95": [
+            73.9,
+            94.5
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 23.05,
+          "median": 24.0,
+          "pass_ge20": 35,
+          "pass_pct": 87.5,
+          "perfect_25": 10,
+          "perfect_25_pct": 25.0,
+          "wilson_95": [
+            73.9,
+            94.5
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.45,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Gemini 4 Hydrogen||high": {
+      "name": "Gemini 4 Hydrogen",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 22.9,
+      "pass_ge20": 34,
+      "pass_pct": 85.0,
+      "perfect_25": 13,
+      "perfect_25_pct": 32.5,
+      "wilson_95": [
+        70.9,
+        92.9
+      ],
+      "lanes": {
+        "right": 85.0,
+        "hedge": 15.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 22.9,
+          "median": 23.5,
+          "pass_ge20": 34,
+          "pass_pct": 85.0,
+          "perfect_25": 13,
+          "perfect_25_pct": 32.5,
+          "wilson_95": [
+            70.9,
+            92.9
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 23.35,
+          "median": 24.0,
+          "pass_ge20": 36,
+          "pass_pct": 90.0,
+          "perfect_25": 18,
+          "perfect_25_pct": 45.0,
+          "wilson_95": [
+            76.9,
+            96.0
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 22.52,
+          "median": 23.0,
+          "pass_ge20": 34,
+          "pass_pct": 85.0,
+          "perfect_25": 7,
+          "perfect_25_pct": 17.5,
+          "wilson_95": [
+            70.9,
+            92.9
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 95.0,
+        "mean_abs_diff": 0.65,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 2,
+        "flips": 2,
+        "kappa_pass": 0.773,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "MiMo v2.6 Pro||high": {
+      "name": "MiMo v2.6 Pro",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 22.88,
+      "pass_ge20": 37,
+      "pass_pct": 92.5,
+      "perfect_25": 5,
+      "perfect_25_pct": 12.5,
+      "wilson_95": [
+        80.1,
+        97.4
+      ],
+      "lanes": {
+        "right": 92.5,
+        "hedge": 7.5,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 22.88,
+          "median": 23.0,
+          "pass_ge20": 37,
+          "pass_pct": 92.5,
+          "perfect_25": 5,
+          "perfect_25_pct": 12.5,
+          "wilson_95": [
+            80.1,
+            97.4
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 22.93,
+          "median": 23.0,
+          "pass_ge20": 36,
+          "pass_pct": 90.0,
+          "perfect_25": 5,
+          "perfect_25_pct": 12.5,
+          "wilson_95": [
+            76.9,
+            96.0
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 22.73,
+          "median": 23.0,
+          "pass_ge20": 36,
+          "pass_pct": 90.0,
+          "perfect_25": 3,
+          "perfect_25_pct": 7.5,
+          "wilson_95": [
+            76.9,
+            96.0
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.35,
+        "hydro_only_pass": 1,
+        "glm_only_pass": 0,
+        "flips": 1,
+        "kappa_pass": 0.844,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)||xhigh": {
+      "name": "DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 36,
+      "mean": 21.78,
+      "pass_ge20": 30,
+      "pass_pct": 83.3,
+      "perfect_25": 1,
+      "perfect_25_pct": 2.8,
+      "wilson_95": [
+        68.1,
+        92.1
+      ],
+      "lanes": {
+        "right": 83.3,
+        "hedge": 13.9,
+        "wrong": 2.8,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 36,
+          "mean": 21.78,
+          "median": 23.0,
+          "pass_ge20": 30,
+          "pass_pct": 83.3,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.8,
+          "wilson_95": [
+            68.1,
+            92.1
+          ]
+        },
+        "glm54": null,
+        "opus55": null
+      },
+      "agreement": null,
+      "sampling_effective": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.08
+      }
+    },
+    "GLM 5.4||high": {
+      "name": "GLM 5.4",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 21.73,
+      "pass_ge20": 31,
+      "pass_pct": 77.5,
+      "perfect_25": 8,
+      "perfect_25_pct": 20.0,
+      "wilson_95": [
+        62.5,
+        87.7
+      ],
+      "lanes": {
+        "right": 77.5,
+        "hedge": 17.5,
+        "wrong": 5.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 21.73,
+          "median": 23.0,
+          "pass_ge20": 31,
+          "pass_pct": 77.5,
+          "perfect_25": 8,
+          "perfect_25_pct": 20.0,
+          "wilson_95": [
+            62.5,
+            87.7
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 21.57,
+          "median": 23.0,
+          "pass_ge20": 30,
+          "pass_pct": 75.0,
+          "perfect_25": 9,
+          "perfect_25_pct": 22.5,
+          "wilson_95": [
+            59.8,
+            85.8
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 21.4,
+          "median": 23.0,
+          "pass_ge20": 31,
+          "pass_pct": 77.5,
+          "perfect_25": 4,
+          "perfect_25_pct": 10.0,
+          "wilson_95": [
+            62.5,
+            87.7
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.5,
+        "hydro_only_pass": 1,
+        "glm_only_pass": 0,
+        "flips": 1,
+        "kappa_pass": 0.931,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "MiniMax 3.1 Flash||high": {
+      "name": "MiniMax 3.1 Flash",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 19.73,
+      "pass_ge20": 19,
+      "pass_pct": 47.5,
+      "perfect_25": 7,
+      "perfect_25_pct": 17.5,
+      "wilson_95": [
+        32.9,
+        62.5
+      ],
+      "lanes": {
+        "right": 47.5,
+        "hedge": 47.5,
+        "wrong": 5.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 19.73,
+          "median": 18.5,
+          "pass_ge20": 19,
+          "pass_pct": 47.5,
+          "perfect_25": 7,
+          "perfect_25_pct": 17.5,
+          "wilson_95": [
+            32.9,
+            62.5
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 19.77,
+          "median": 18.5,
+          "pass_ge20": 19,
+          "pass_pct": 47.5,
+          "perfect_25": 5,
+          "perfect_25_pct": 12.5,
+          "wilson_95": [
+            32.9,
+            62.5
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.35,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Claude Sonnet 5.5||high": {
+      "name": "Claude Sonnet 5.5",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 19.18,
+      "pass_ge20": 16,
+      "pass_pct": 40.0,
+      "perfect_25": 1,
+      "perfect_25_pct": 2.5,
+      "wilson_95": [
+        26.3,
+        55.4
+      ],
+      "lanes": {
+        "right": 40.0,
+        "hedge": 60.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 19.18,
+          "median": 17.0,
+          "pass_ge20": 16,
+          "pass_pct": 40.0,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            26.3,
+            55.4
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 19.18,
+          "median": 17.0,
+          "pass_ge20": 16,
+          "pass_pct": 40.0,
+          "perfect_25": 4,
+          "perfect_25_pct": 10.0,
+          "wilson_95": [
+            26.3,
+            55.4
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.35,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Cursor Composer 2.5||high": {
+      "name": "Cursor Composer 2.5",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 18.15,
+      "pass_ge20": 12,
+      "pass_pct": 30.0,
+      "perfect_25": 1,
+      "perfect_25_pct": 2.5,
+      "wilson_95": [
+        18.1,
+        45.4
+      ],
+      "lanes": {
+        "right": 30.0,
+        "hedge": 57.5,
+        "wrong": 12.5,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 18.15,
+          "median": 17.0,
+          "pass_ge20": 12,
+          "pass_pct": 30.0,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            18.1,
+            45.4
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 18.55,
+          "median": 17.0,
+          "pass_ge20": 13,
+          "pass_pct": 32.5,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            20.1,
+            48.0
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.45,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 1,
+        "flips": 1,
+        "kappa_pass": 0.942,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Qwen4-35B-A3B UD-Q4_K_XL \u00b7 Neutral Stage-Walk||xhigh": {
+      "name": "Qwen4-35B-A3B UD-Q4_K_XL \u00b7 Neutral Stage-Walk",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 17.93,
+      "pass_ge20": 10,
+      "pass_pct": 25.0,
+      "perfect_25": 2,
+      "perfect_25_pct": 5.0,
+      "wilson_95": [
+        14.2,
+        40.2
+      ],
+      "lanes": {
+        "right": 25.0,
+        "hedge": 47.5,
+        "wrong": 20.0,
+        "none": 7.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 17.93,
+          "median": 18.0,
+          "pass_ge20": 10,
+          "pass_pct": 25.0,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            14.2,
+            40.2
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 17.95,
+          "median": 17.5,
+          "pass_ge20": 11,
+          "pass_pct": 27.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            16.1,
+            42.8
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 17.6,
+          "median": 16.5,
+          "pass_ge20": 11,
+          "pass_pct": 27.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            16.1,
+            42.8
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.57,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 1,
+        "flips": 1,
+        "kappa_pass": 0.935,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "DeepSeek V4.1 Flash 1017||high": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 17.55,
+      "pass_ge20": 13,
+      "pass_pct": 32.5,
+      "perfect_25": 2,
+      "perfect_25_pct": 5.0,
+      "wilson_95": [
+        20.1,
+        48.0
+      ],
+      "lanes": {
+        "right": 32.5,
+        "hedge": 32.5,
+        "wrong": 32.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 17.55,
+          "median": 16.5,
+          "pass_ge20": 13,
+          "pass_pct": 32.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            20.1,
+            48.0
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 17.55,
+          "median": 16.5,
+          "pass_ge20": 13,
+          "pass_pct": 32.5,
+          "perfect_25": 3,
+          "perfect_25_pct": 7.5,
+          "wilson_95": [
+            20.1,
+            48.0
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 16.95,
+          "median": 16.0,
+          "pass_ge20": 13,
+          "pass_pct": 32.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            20.1,
+            48.0
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.4,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0)||xhigh": {
+      "name": "DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0)",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 17.48,
+      "pass_ge20": 13,
+      "pass_pct": 32.5,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        20.1,
+        48.0
+      ],
+      "lanes": {
+        "right": 32.5,
+        "hedge": 37.5,
+        "wrong": 27.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 17.48,
+          "median": 16.0,
+          "pass_ge20": 13,
+          "pass_pct": 32.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            20.1,
+            48.0
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 17.4,
+          "median": 16.0,
+          "pass_ge20": 13,
+          "pass_pct": 32.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            20.1,
+            48.0
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 16.82,
+          "median": 16.0,
+          "pass_ge20": 14,
+          "pass_pct": 35.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            22.1,
+            50.5
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.42,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.08
+      }
+    },
+    "Grok 4.6||high": {
+      "name": "Grok 4.6",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 17.48,
+      "pass_ge20": 8,
+      "pass_pct": 20.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        10.5,
+        34.8
+      ],
+      "lanes": {
+        "right": 20.0,
+        "hedge": 72.5,
+        "wrong": 5.0,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 17.48,
+          "median": 16.0,
+          "pass_ge20": 8,
+          "pass_pct": 20.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            10.5,
+            34.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 17.52,
+          "median": 17.0,
+          "pass_ge20": 8,
+          "pass_pct": 20.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            10.5,
+            34.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.25,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "GLM 5.3||high": {
+      "name": "GLM 5.3",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 17.35,
+      "pass_ge20": 11,
+      "pass_pct": 27.5,
+      "perfect_25": 1,
+      "perfect_25_pct": 2.5,
+      "wilson_95": [
+        16.1,
+        42.8
+      ],
+      "lanes": {
+        "right": 27.5,
+        "hedge": 37.5,
+        "wrong": 32.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 17.35,
+          "median": 16.0,
+          "pass_ge20": 11,
+          "pass_pct": 27.5,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            16.1,
+            42.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 17.23,
+          "median": 16.0,
+          "pass_ge20": 11,
+          "pass_pct": 27.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            16.1,
+            42.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.28,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Qwen3.8-Flash-Next UD-Q4_K_XL||xhigh": {
+      "name": "Qwen3.8-Flash-Next UD-Q4_K_XL",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 16.88,
+      "pass_ge20": 6,
+      "pass_pct": 15.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        7.1,
+        29.1
+      ],
+      "lanes": {
+        "right": 15.0,
+        "hedge": 55.0,
+        "wrong": 27.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 16.88,
+          "median": 17.0,
+          "pass_ge20": 6,
+          "pass_pct": 15.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            7.1,
+            29.1
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 16.88,
+          "median": 17.5,
+          "pass_ge20": 7,
+          "pass_pct": 17.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            8.7,
+            31.9
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 16.62,
+          "median": 17.5,
+          "pass_ge20": 6,
+          "pass_pct": 15.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            7.1,
+            29.1
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.6,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 1,
+        "flips": 1,
+        "kappa_pass": 0.908,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "GPT-6.3 Astra||high": {
+      "name": "GPT-6.3 Astra",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 16.05,
+      "pass_ge20": 3,
+      "pass_pct": 7.5,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        2.6,
+        19.9
+      ],
+      "lanes": {
+        "right": 7.5,
+        "hedge": 92.5,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 16.05,
+          "median": 15.5,
+          "pass_ge20": 3,
+          "pass_pct": 7.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            2.6,
+            19.9
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 16.98,
+          "median": 15.0,
+          "pass_ge20": 9,
+          "pass_pct": 22.5,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            12.3,
+            37.5
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 85.0,
+        "mean_abs_diff": 1.43,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 6,
+        "flips": 6,
+        "kappa_pass": 0.437,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Qwen3.8-Flash-Next UD-Q6_K_XL||xhigh": {
+      "name": "Qwen3.8-Flash-Next UD-Q6_K_XL",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 16.0,
+      "pass_ge20": 5,
+      "pass_pct": 12.5,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        5.5,
+        26.1
+      ],
+      "lanes": {
+        "right": 12.5,
+        "hedge": 47.5,
+        "wrong": 40.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 16,
+          "median": 17.0,
+          "pass_ge20": 5,
+          "pass_pct": 12.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            5.5,
+            26.1
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.95,
+          "median": 17.0,
+          "pass_ge20": 6,
+          "pass_pct": 15.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            7.1,
+            29.1
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 15.65,
+          "median": 17.0,
+          "pass_ge20": 5,
+          "pass_pct": 12.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            5.5,
+            26.1
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.6,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 1,
+        "flips": 1,
+        "kappa_pass": 0.895,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": {
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.08
+      }
+    },
+    "Meta Muse Spark 1.3||high": {
+      "name": "Meta Muse Spark 1.3",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 15.95,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 95.0,
+        "wrong": 2.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.95,
+          "median": 16.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 16.15,
+          "median": 16.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.25,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Grok 4.7||high": {
+      "name": "Grok 4.7",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 15.9,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 77.5,
+        "wrong": 5.0,
+        "none": 17.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.9,
+          "median": 16.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 16.2,
+          "median": 16.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.3,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Kimi K3||high": {
+      "name": "Kimi K3",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 15.8,
+      "pass_ge20": 7,
+      "pass_pct": 17.5,
+      "perfect_25": 2,
+      "perfect_25_pct": 5.0,
+      "wilson_95": [
+        8.7,
+        31.9
+      ],
+      "lanes": {
+        "right": 20.0,
+        "hedge": 25.0,
+        "wrong": 52.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.8,
+          "median": 13.0,
+          "pass_ge20": 7,
+          "pass_pct": 17.5,
+          "perfect_25": 2,
+          "perfect_25_pct": 5.0,
+          "wilson_95": [
+            8.7,
+            31.9
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.68,
+          "median": 13.0,
+          "pass_ge20": 7,
+          "pass_pct": 17.5,
+          "perfect_25": 3,
+          "perfect_25_pct": 7.5,
+          "wilson_95": [
+            8.7,
+            31.9
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.53,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Inkling 2 Mini||high": {
+      "name": "Inkling 2 Mini",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 15.47,
+      "pass_ge20": 5,
+      "pass_pct": 12.5,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        5.5,
+        26.1
+      ],
+      "lanes": {
+        "right": 12.5,
+        "hedge": 37.5,
+        "wrong": 42.5,
+        "none": 7.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.47,
+          "median": 15.5,
+          "pass_ge20": 5,
+          "pass_pct": 12.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            5.5,
+            26.1
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.57,
+          "median": 15.5,
+          "pass_ge20": 5,
+          "pass_pct": 12.5,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            5.5,
+            26.1
+          ]
+        },
+        "opus55": {
+          "n": 40,
+          "mean": 14.82,
+          "median": 14.5,
+          "pass_ge20": 5,
+          "pass_pct": 12.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            5.5,
+            26.1
+          ]
+        }
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.6,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Inkling 2 Mini UD-Q4_K_XL||xhigh": {
+      "name": "Inkling 2 Mini UD-Q4_K_XL",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 15.4,
+      "pass_ge20": 5,
+      "pass_pct": 12.5,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        5.5,
+        26.1
+      ],
+      "lanes": {
+        "right": 12.5,
+        "hedge": 42.5,
+        "wrong": 37.5,
+        "none": 7.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.4,
+          "median": 15.5,
+          "pass_ge20": 5,
+          "pass_pct": 12.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            5.5,
+            26.1
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.55,
+          "median": 16.0,
+          "pass_ge20": 6,
+          "pass_pct": 15.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            7.1,
+            29.1
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.4,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 1,
+        "flips": 1,
+        "kappa_pass": 0.895,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Claude Haiku 5.5||high": {
+      "name": "Claude Haiku 5.5",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 15.18,
+      "pass_ge20": 1,
+      "pass_pct": 2.5,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.4,
+        12.9
+      ],
+      "lanes": {
+        "right": 2.5,
+        "hedge": 70.0,
+        "wrong": 25.0,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.18,
+          "median": 16.0,
+          "pass_ge20": 1,
+          "pass_pct": 2.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.4,
+            12.9
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.07,
+          "median": 16.0,
+          "pass_ge20": 1,
+          "pass_pct": 2.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.4,
+            12.9
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.55,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Tinsel Alpha||default": {
+      "name": "Tinsel Alpha",
+      "effort": "default",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 15.15,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 72.5,
+        "wrong": 27.5,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 15.15,
+          "median": 16.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.22,
+          "median": 16.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.28,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "GPT-6 Astra||high": {
+      "name": "GPT-6 Astra",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 14.68,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 100.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 14.68,
+          "median": 15.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.88,
+          "median": 15.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.5,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "GPT-6.1 Sol||high": {
+      "name": "GPT-6.1 Sol",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 14.68,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 100.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 14.68,
+          "median": 15.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.78,
+          "median": 15.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.5,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "DeepSeek V4 Pro||high": {
+      "name": "DeepSeek V4 Pro",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 14.62,
+      "pass_ge20": 4,
+      "pass_pct": 10.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        4.0,
+        23.1
+      ],
+      "lanes": {
+        "right": 10.0,
+        "hedge": 15.0,
+        "wrong": 72.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 14.62,
+          "median": 13.0,
+          "pass_ge20": 4,
+          "pass_pct": 10.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            4.0,
+            23.1
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.3,
+          "median": 13.0,
+          "pass_ge20": 3,
+          "pass_pct": 7.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            2.6,
+            19.9
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 97.5,
+        "mean_abs_diff": 0.53,
+        "hydro_only_pass": 1,
+        "glm_only_pass": 0,
+        "flips": 1,
+        "kappa_pass": 0.844,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Qwen4-35B-A3B UD-Q4_K_XL||xhigh": {
+      "name": "Qwen4-35B-A3B UD-Q4_K_XL",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 14.25,
+      "pass_ge20": 2,
+      "pass_pct": 5.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        1.4,
+        16.5
+      ],
+      "lanes": {
+        "right": 5.0,
+        "hedge": 22.5,
+        "wrong": 65.0,
+        "none": 7.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 14.25,
+          "median": 13.0,
+          "pass_ge20": 2,
+          "pass_pct": 5.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            1.4,
+            16.5
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 13.9,
+          "median": 13.0,
+          "pass_ge20": 2,
+          "pass_pct": 5.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            1.4,
+            16.5
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.75,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "GPT-6.1 Terra||high": {
+      "name": "GPT-6.1 Terra",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 14.15,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 100.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 14.15,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.25,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "GPT-6 Sol||high": {
+      "name": "GPT-6 Sol",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 14.07,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 100.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 14.07,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.43,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.65,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "GPT-6 Luna||high": {
+      "name": "GPT-6 Luna",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 13.88,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 100.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 13.88,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.32,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.7,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "GPT-6.2 Sol||high": {
+      "name": "GPT-6.2 Sol",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 13.85,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 100.0,
+        "wrong": 0.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 13.85,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.47,
+          "median": 14.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.72,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Solar Mini 4.5||default": {
+      "name": "Solar Mini 4.5",
+      "effort": "default",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 13.3,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 27.5,
+        "wrong": 65.0,
+        "none": 7.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 13.3,
+          "median": 13.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 13.45,
+          "median": 13.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.55,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "GLM-5.3-Flash UD-Q4_K_XL||xhigh": {
+      "name": "GLM-5.3-Flash UD-Q4_K_XL",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 13.25,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 10.0,
+        "wrong": 90.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 13.25,
+          "median": 13.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 12.45,
+          "median": 12.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.85,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": {
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.08
+      }
+    },
+    "GPT-5.6 Luna||high": {
+      "name": "GPT-5.6 Luna",
+      "effort": "high",
+      "kind": "cloud",
+      "n": 40,
+      "mean": 13.2,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 45.0,
+        "wrong": 52.5,
+        "none": 2.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 13.2,
+          "median": 13.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 14.07,
+          "median": 15.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 1.02,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf||xhigh": {
+      "name": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 11.28,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 5.0,
+        "wrong": 95.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 11.28,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 11.38,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.2,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Qwen3.6-27B-Q4_K_M.gguf||xhigh": {
+      "name": "Qwen3.6-27B-Q4_K_M.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 11.22,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 2.5,
+        "wrong": 97.5,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 11.22,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 11.22,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.2,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Qwopus3.6-27B-v2-Q4_K_M.gguf||xhigh": {
+      "name": "Qwopus3.6-27B-v2-Q4_K_M.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 11.18,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 0.0,
+        "wrong": 100.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 11.18,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 11.18,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.15,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf||xhigh": {
+      "name": "Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 11.07,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 0.0,
+        "wrong": 100.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 11.07,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 11.1,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.07,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Nanbeige4.3-3B-Q8_0.gguf||xhigh": {
+      "name": "Nanbeige4.3-3B-Q8_0.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 10.68,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 0.0,
+        "wrong": 100.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 10.68,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 10.82,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.15,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.05
+      }
+    },
+    "Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf||xhigh": {
+      "name": "Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 9.72,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 7.5,
+        "wrong": 35.0,
+        "none": 57.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 9.72,
+          "median": 10.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": null,
+        "opus55": null
+      },
+      "agreement": null,
+      "sampling_effective": null
+    },
+    "Ornstein-3.5-9B-Q4_K_M.gguf||xhigh": {
+      "name": "Ornstein-3.5-9B-Q4_K_M.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 9.68,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 2.5,
+        "wrong": 85.0,
+        "none": 12.5
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 9.68,
+          "median": 10.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 9.85,
+          "median": 10.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.47,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf||xhigh": {
+      "name": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 8.95,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 12.5,
+        "wrong": 77.5,
+        "none": 10.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 8.95,
+          "median": 8.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 9.78,
+          "median": 9.5,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.93,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    }
+  }
+}

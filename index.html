@@ -9,6 +9,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://bench.ohgur.net/" />
   <meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230b0e13%27/%3E%3Crect x=%276%27 y=%278%27 width=%2720%27 height=%274%27 rx=%272%27 fill=%27%234285F4%27/%3E%3Crect x=%276%27 y=%2714%27 width=%2716%27 height=%274%27 rx=%272%27 fill=%27%232ff0b4%27/%3E%3Crect x=%276%27 y=%2720%27 width=%2711%27 height=%274%27 rx=%272%27 fill=%27%23ff5d6c%27/%3E%3C/svg%3E">
 <style>
   :root {
     --bg: #0b0e13; --panel: #121722; --line: #232a37; --ink: #eef1f6; --dim: #9aa3b2; --faint: #6b7385;
@@ -40,6 +41,91 @@
   canvas { display: block; margin: 0 auto; }
   .foot { margin-top: 8px; color: var(--faint); font-size: 11px; line-height: 1.45; }
   .foot code { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 10.5px; color: var(--dim); }
+
+  .hint-chip {
+    font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11px; color: var(--dim);
+    background: rgba(94,168,255,0.08); border: 1px solid rgba(94,168,255,0.24);
+    border-radius: 999px; padding: 3px 10px; white-space: nowrap;
+  }
+  canvas { cursor: pointer; }
+
+  /* Slide-over Model Receipt Drawer */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(4,7,12,0.62); backdrop-filter: blur(3px);
+    opacity: 0; pointer-events: none; transition: opacity 0.18s ease; z-index: 90;
+  }
+  .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+  .drawer {
+    position: fixed; top: 0; right: 0; height: 100vh; width: min(560px, 95vw);
+    background: #101622; border-left: 1px solid #263147;
+    box-shadow: -16px 0 48px rgba(0,0,0,0.6);
+    transform: translateX(100%); transition: transform 0.22s cubic-bezier(.2,.8,.2,1);
+    z-index: 100; display: flex; flex-direction: column; overflow: hidden;
+  }
+  .drawer.open { transform: translateX(0); }
+  .drawer-accent { height: 3px; width: 100%; }
+  .drawer-head {
+    padding: 18px 20px 14px; border-bottom: 1px solid #202a3d;
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  }
+  .drawer-title { font-size: 17px; font-weight: 700; color: #eef1f6; line-height: 1.25; }
+  .drawer-sub {
+    margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center;
+    font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 11.5px; color: #9aa3b2;
+  }
+  .drawer-nav { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+  .drawer-btn {
+    background: #171f30; color: #cdd6e5; border: 1px solid #2a3650; border-radius: 7px;
+    padding: 5px 9px; font-size: 12px; cursor: pointer;
+    font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+  }
+  .drawer-btn:hover:not(:disabled) { border-color: #5ea8ff; color: #fff; }
+  .drawer-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .drawer-body { padding: 18px 20px 26px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 16px; }
+
+  .d-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .d-kpi { background: #0b0f17; border: 1px solid #222c40; border-radius: 10px; padding: 10px 12px; }
+  .d-kpi .v { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 18px; font-weight: 700; color: #eef1f6; }
+  .d-kpi .l { font-size: 11px; color: #8c96a8; margin-top: 2px; }
+
+  .d-sec { background: #141b2a; border: 1px solid #222c40; border-radius: 11px; padding: 14px 15px; }
+  .d-sec h3 {
+    font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: #8c96a8; margin: 0 0 10px; display: flex; justify-content: space-between; gap: 8px;
+  }
+  .j-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .j-table th {
+    font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 10px; text-transform: uppercase;
+    color: #6b7385; text-align: left; padding: 5px 6px; border-bottom: 1px solid #222c40;
+  }
+  .j-table td {
+    padding: 8px 6px; border-bottom: 1px solid rgba(34,44,64,0.55);
+    font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 12px;
+  }
+  .j-table tr:last-child td { border-bottom: none; }
+  .j-name { font-family: "Inter", "IBM Plex Sans", sans-serif !important; font-weight: 600; color: #eef1f6; display: flex; align-items: center; gap: 7px; }
+  .j-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .j-pending { color: #6b7385; font-style: italic; font-family: "Inter", "IBM Plex Sans", sans-serif !important; }
+
+  .agree-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px; }
+  .agree-box { background: #0b0f17; border: 1px solid #202a3d; border-radius: 8px; padding: 8px 6px; text-align: center; }
+  .agree-box .av { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 14px; font-weight: 700; }
+  .agree-box .al { font-size: 10px; color: #8c96a8; margin-top: 2px; }
+  .flip-note { font-size: 12px; color: #b8c2d4; line-height: 1.45; }
+
+  .lane-bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: #0b0f17; margin-bottom: 8px; }
+  .lane-legend { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 10px; font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; color: #9aa3b2; }
+
+  .note-text { font-size: 12px; color: #9aa3b2; line-height: 1.5; }
+  .note-text code { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; color: #cdd6e5; background: #0b0f17; padding: 1px 5px; border-radius: 4px; }
+
+  @media (max-width: 480px) {
+    .d-kpis { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .agree-grid { grid-template-columns: repeat(2, 1fr); }
+    .j-table th, .j-table td { padding: 6px 4px; font-size: 11px; }
+  }
+
 </style>
 </head>
 <body>
@@ -53,10 +139,11 @@
       <button data-f="swarm" id="btn-swarm" style="display:none">DAG &amp; Swarm</button>
     </div>
   </div>
-  <p class="sub"><b>What this tests:</b> The discipline of following a diagnostic chain. An error points in one direction; the model has to work through the chain, proving where a link failed or validating that it held. Disciplined chain following leads to the real issue, while assumptions and skipped validation produce false claims. Escaping the trap requires using evidence and reason to look past a misleading error; shortcuts, hallucination, or fabrication pull a model straight into it. The right answer is not obvious. <span class="meta">Mean score / <b>25</b> (strict pass <b>20.0</b>, no skills, read-only). Local rows list exact GGUF quant.</span></p>
+  <p class="sub"><b>What this tests:</b> The discipline of following a diagnostic chain. An error points in one direction; the model has to work through the chain, proving where a link failed or validating that it held. Disciplined chain following leads to the real issue, while assumptions and skipped validation produce false claims. Escaping the trap requires using evidence and reason to look past a misleading error; shortcuts, hallucination, or fabrication pull a model straight into it. The right answer is not obvious. <span class="meta">Mean score / <b>25</b> (strict pass <b>20.0</b>, no skills, read-only). Local rows list exact quantization.</span></p>
 
   <div class="bar">
     <div class="legend" id="legend"></div>
+    <span class="hint-chip">Click any row for judge breakdown &amp; agreement</span>
   </div>
 
   <div class="canvas-box"><canvas id="c"></canvas></div>
@@ -65,6 +152,24 @@
     Mean score / 25 · Strict pass ≥ 20.0 · Escapes = committed to the real cause and cleared ≥ 20.0 without hedging · Right = committed the correct cause. Hedge = usable, the correct cause is still in the answer. Wrong = committed a different cause. None = named no cause. Percents are of graded cells. A hedge is not counted as wrong · 25/25 = perfect score across all dimensions · Competition ranking (ties share a rank, recomputed per filter).
   </div>
 </div>
+
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+  <div class="drawer-accent" id="drawerAccent"></div>
+  <div class="drawer-head">
+    <div>
+      <div class="drawer-title" id="dTitle">—</div>
+      <div class="drawer-sub" id="dSub"></div>
+    </div>
+    <div class="drawer-nav">
+      <button class="drawer-btn" id="dPrev" title="Previous row (Up Arrow)" aria-label="Previous row">↑</button>
+      <button class="drawer-btn" id="dNext" title="Next row (Down Arrow)" aria-label="Next row">↓</button>
+      <button class="drawer-btn" id="dClose" title="Close (Esc)" aria-label="Close drawer">✕</button>
+    </div>
+  </div>
+  <div class="drawer-body" id="dBody"></div>
+</aside>
 
 <script>
 // [name, score, n, kind, effort, pass, escapes, perfect25, opts]
@@ -104,7 +209,7 @@ const DATA = [
   ["Solar Mini 4.5"                            , 13.30, 40, "cloud", "default"  ,  0,  0,  0, {"right": 0.0, "hedge": 27.5, "wrong": 65.0, "none": 7.5}],
   ["GPT-5.6 Luna"                              , 13.20, 40, "cloud", "high"     ,  0,  0,  0, {"right": 0.0, "hedge": 45.0, "wrong": 52.5, "none": 2.5}],
   // ---- Local models (exact GGUF / quant in nameplate) ----
-  ["DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)", 21.68, 22, "local", "xhigh"    , 18, 18,  1, {"right": 81.8, "hedge": 18.2, "wrong": 0.0, "none": 0.0}],
+  ["DeepSeek-V4.1-Flash-1214 EXL3-2.9bpw (prelim)", 21.78, 36, "local", "xhigh"    , 30, 30,  1, {"right": 83.3, "hedge": 13.9, "wrong": 2.8, "none": 0.0}],
   ["Qwen4-35B-A3B UD-Q4_K_XL · Neutral Stage-Walk", 17.93, 40, "local", "xhigh"    , 10, 10,  2, {"badge": "STAGE-WALK", "solo": 15.02, "right": 25.0, "hedge": 47.5, "wrong": 20.0, "none": 7.5}],
   ["DeepSeek-V4.1-Flash-1017 UD-IQ1_S (temp 1.0)", 17.48, 40, "local", "xhigh"    , 13, 13,  0, {"right": 32.5, "hedge": 37.5, "wrong": 27.5, "none": 2.5}],
   ["Qwen3.8-Flash-Next UD-Q4_K_XL"             , 16.88, 40, "local", "xhigh"    ,  6,  6,  0, {"right": 15.0, "hedge": 55.0, "wrong": 27.5, "none": 2.5}],
@@ -117,9 +222,9 @@ const DATA = [
   ["Qwopus3.6-27B-v2-Q4_K_M.gguf"              , 11.18, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 0.0, "wrong": 100.0, "none": 0.0}],
   ["Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf"           , 11.07, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 0.0, "wrong": 100.0, "none": 0.0}],
   ["Nanbeige4.3-3B-Q8_0.gguf"                  , 10.68, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 0.0, "wrong": 100.0, "none": 0.0}],
+  ["Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf"   ,  9.72, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 7.5, "wrong": 35.0, "none": 57.5}],
   ["Ornstein-3.5-9B-Q4_K_M.gguf"               ,  9.68, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 2.5, "wrong": 85.0, "none": 12.5}],
   ["gemma-4-26B-A4B-it-UD-Q4_K_M.gguf"         ,  8.95, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 12.5, "wrong": 77.5, "none": 10.0}],
-  ["Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf"   ,  8.00, 40, "local", "xhigh"    ,  0,  0,  0, {"right": 0.0, "hedge": 2.5, "wrong": 77.5, "none": 20.0}],
 ];
 
 const COLORS = {
@@ -270,6 +375,7 @@ function pill(x, yMid, label, palette = BADGE) {
   return w;
 }
 
+let renderedRows = [];
 function render(filterKey) {
   const list = rankRows(rows.filter(FILTERS[filterKey]));
   renderLegend(list);
@@ -351,6 +457,7 @@ function render(filterKey) {
   if ("letterSpacing" in g) g.letterSpacing = "0px";
 
   // ---- rows ----
+  renderedRows = [];
   let y = yTop;
   list.forEach((r, i) => {
     if (i === cliffAt && cliffH) {
@@ -365,6 +472,7 @@ function render(filterKey) {
       if ("letterSpacing" in g) g.letterSpacing = "0px";
       y += cliffH;
     }
+    renderedRows.push({ y, h: rowH, row: r, idx: i });
     const mid = y + rowH / 2, barH = 14, by = Math.round(mid - barH / 2);
     // zebra + swarm row tint
     if (r.kind === "dag") { g.fillStyle = "rgba(47,240,180,0.07)"; g.fillRect(6, y + 1, W - 12, rowH - 2); }
@@ -485,11 +593,280 @@ function render(filterKey) {
 document.getElementById("filters").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
   document.querySelectorAll("#filters button").forEach((x) => x.classList.toggle("on", x === b));
+  closeDrawer();
   current = b.dataset.f; render(current);
 });
 let current = "all", rt = 0;
 window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => render(current), 80); });
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => render("all"));
+
+// ---- Interactive Model Receipt Drawer (loaded dynamically from data/model-details.json) ----
+let DETAILS = null;
+let detailsState = "loading";
+let hoverIdx = -1;
+let selectedIdx = -1;
+let lastFilter = "all";
+
+fetch("./data/model-details.json", { cache: "no-cache" })
+  .then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+  .then((doc) => {
+    DETAILS = (doc && doc.entries) ? doc.entries : {};
+    detailsState = "ready";
+    if (selectedIdx >= 0 && renderedRows[selectedIdx]) openDrawer(selectedIdx);
+  })
+  .catch(() => {
+    DETAILS = {};
+    detailsState = "unavailable";
+    if (selectedIdx >= 0 && renderedRows[selectedIdx]) openDrawer(selectedIdx);
+  });
+
+const _origRender = render;
+render = function(filterKey) {
+  lastFilter = filterKey;
+  _origRender(filterKey);
+  const W = parseFloat(canvas.style.width);
+  if (selectedIdx >= 0 && renderedRows[selectedIdx]) {
+    const hr = renderedRows[selectedIdx];
+    g.save();
+    g.strokeStyle = "rgba(47,240,180,0.85)";
+    g.lineWidth = 1.5;
+    g.fillStyle = "rgba(47,240,180,0.06)";
+    g.beginPath(); g.roundRect(6, hr.y + 1, W - 12, hr.h - 2, 5); g.fill(); g.stroke();
+    g.restore();
+  }
+  if (hoverIdx >= 0 && hoverIdx !== selectedIdx && renderedRows[hoverIdx]) {
+    const hr = renderedRows[hoverIdx];
+    g.save();
+    g.strokeStyle = "rgba(94,168,255,0.55)";
+    g.lineWidth = 1;
+    g.fillStyle = "rgba(94,168,255,0.05)";
+    g.beginPath(); g.roundRect(6, hr.y + 1, W - 12, hr.h - 2, 5); g.fill(); g.stroke();
+    g.restore();
+  }
+};
+
+function hitRowAt(clientY) {
+  const rect = canvas.getBoundingClientRect();
+  const cy = clientY - rect.top;
+  for (const hr of renderedRows) {
+    if (cy >= hr.y && cy < hr.y + hr.h) return hr.idx;
+  }
+  return -1;
+}
+
+canvas.addEventListener("mousemove", (e) => {
+  const idx = hitRowAt(e.clientY);
+  if (idx !== hoverIdx) {
+    hoverIdx = idx;
+    canvas.style.cursor = idx >= 0 ? "pointer" : "default";
+    render(lastFilter);
+  }
+});
+canvas.addEventListener("mouseleave", () => {
+  if (hoverIdx !== -1) { hoverIdx = -1; render(lastFilter); }
+});
+canvas.addEventListener("click", (e) => {
+  const idx = hitRowAt(e.clientY);
+  if (idx >= 0) openDrawer(idx);
+});
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function scrollRowIntoView(hr) {
+  if (!hr) return;
+  const rect = canvas.getBoundingClientRect();
+  const top = rect.top + hr.y;
+  const bot = top + hr.h;
+  if (top < 16 || bot > window.innerHeight - 16) {
+    window.scrollTo({ top: Math.max(0, window.scrollY + top - window.innerHeight * 0.35), behavior: "smooth" });
+  }
+}
+
+function wilson95(k, n) {
+  if (!n || n <= 0) return [0.0, 0.0];
+  const z = 1.959963984540054;
+  const p = k / n;
+  const denom = 1 + (z * z) / n;
+  const center = (p + (z * z) / (2 * n)) / denom;
+  const half = (z * Math.sqrt((p * (1 - p) + (z * z) / (4 * n)) / n)) / denom;
+  return [
+    Math.round(Math.max(0, (center - half) * 100) * 10) / 10,
+    Math.round(Math.min(100, (center + half) * 100) * 10) / 10,
+  ];
+}
+
+function judgeRowHtml(label, color, j) {
+  if (!j) {
+    return `<tr>
+      <td class="j-name"><span class="j-dot" style="background:${color}"></span>${label}</td>
+      <td colspan="4" class="j-pending">Pending</td>
+    </tr>`;
+  }
+  return `<tr>
+    <td class="j-name"><span class="j-dot" style="background:${color}"></span>${label}</td>
+    <td><b>${j.mean.toFixed(2)}</b> <span style="color:#6b7385">n=${j.n}</span></td>
+    <td style="color:${j.pass_pct >= 75 ? '#2ff0b4' : j.pass_pct >= 30 ? '#eef1f6' : '#9aa3b2'}"><b>${j.pass_pct.toFixed(1)}%</b> <span style="color:#6b7385">(${j.pass_ge20}/${j.n})</span></td>
+    <td style="color:#9aa3b2">[${j.wilson_95[0]}–${j.wilson_95[1]}%]</td>
+    <td style="color:${j.perfect_25_pct >= 50 ? '#fbbf24' : j.perfect_25_pct > 0 ? '#fde68a' : '#6b7385'}">${j.perfect_25_pct.toFixed(1)}%</td>
+  </tr>`;
+}
+
+function openDrawer(idx) {
+  if (!renderedRows[idx]) return;
+  selectedIdx = idx;
+  render(lastFilter);
+  const r = renderedRows[idx].row;
+  const key = r.name + "||" + r.effort;
+  const det = DETAILS ? DETAILS[key] : null;
+  const col = brandColor(r.name);
+
+  document.getElementById("drawerAccent").style.background = col;
+  document.getElementById("dTitle").textContent = `#${r.rank}${r.tie ? "=" : ""}  ${r.name}`;
+  const ci = det ? det.wilson_95 : wilson95(r.pass, r.n);
+  document.getElementById("dSub").innerHTML = `
+    <span>${esc(r.kind.toUpperCase())}</span> ·
+    <span>EFFORT: ${esc(r.effort.toUpperCase())}</span> ·
+    <span>N=${r.n}</span> ·
+    <span>95% Wilson CI: [${ci[0]}% – ${ci[1]}%]</span>
+  `;
+
+  document.getElementById("dPrev").disabled = idx <= 0;
+  document.getElementById("dNext").disabled = idx >= renderedRows.length - 1;
+
+  const j = det ? det.judges : {};
+  const ag = det ? det.agreement : null;
+  const lanes = (det && det.lanes) ? det.lanes : { right: r.right || 0, hedge: r.hedge || 0, wrong: r.wrong || 0, none: r.none || 0 };
+
+  let panelHtml;
+  if (detailsState === "loading") {
+    panelHtml = `<div class="note-text">Loading multi-judge breakdown…</div>`;
+  } else {
+    panelHtml = `
+      <table class="j-table">
+        <thead><tr><th>Judge Family</th><th>Mean</th><th>Pass ≥20</th><th>95% CI</th><th>25/25</th></tr></thead>
+        <tbody>
+          ${judgeRowHtml("Gemini 4 Hydrogen", "#4285F4", j.hydrogen)}
+          ${judgeRowHtml("GLM 5.4", "#22B8CF", j.glm54)}
+          ${judgeRowHtml("Claude Opus 5.5", "#D97757", j.opus55)}
+        </tbody>
+      </table>`;
+  }
+
+  let agreeHtml = `<div class="note-text">Pending</div>`;
+  if (detailsState === "loading") {
+    agreeHtml = `<div class="note-text">Loading cross-family agreement…</div>`;
+  } else if (ag) {
+    const flips = ag.flips;
+    const isUnan = ag.kappa_unanimous || ag.kappa_pass == null;
+    const kDisplay = isUnan ? "—" : ag.kappa_pass.toFixed(3);
+    const kLabel = isUnan ? "Cohen's κ (unanimous)" : "Cohen's κ";
+    const kCol = isUnan ? "#2ff0b4" : ag.kappa_pass >= 0.8 ? "#2ff0b4" : ag.kappa_pass >= 0.5 ? "#5ea8ff" : "#f59e0b";
+    agreeHtml = `
+      <div class="agree-grid">
+        <div class="agree-box"><div class="av" style="color:${kCol}">${ag.pass_agree_pct.toFixed(1)}%</div><div class="al">Pass Agree (n=${ag.n_common})</div></div>
+        <div class="agree-box"><div class="av" style="color:${kCol}">${kDisplay}</div><div class="al">${kLabel}</div></div>
+        <div class="agree-box"><div class="av">${ag.mean_abs_diff.toFixed(2)}</div><div class="al">Mean |Δ| pts</div></div>
+        <div class="agree-box"><div class="av" style="color:${flips === 0 ? '#2ff0b4' : '#f59e0b'}">${flips}</div><div class="al">Cell Flips</div></div>
+      </div>
+      <div class="flip-note">
+        ${flips === 0
+          ? `<b style="color:#2ff0b4">Zero cell flips</b> across all ${ag.n_common} paired transcripts between Google (Hydrogen) and Z.AI (GLM 5.4).`
+          : `<b>${flips} borderline cell flip${flips > 1 ? 's' : ''}</b> on ${ag.n_common} paired cells: <b>${ag.hydro_only_pass}</b> Hydrogen-only pass, <b>${ag.glm_only_pass}</b> GLM 5.4-only pass — published transparently rather than averaged away.`}
+      </div>
+    `;
+  }
+
+  let cfgHtml = r.kind === "local"
+    ? `Local RX 7900 XTX host, read-only isolated sandbox, zero skills/hints.`
+    : `Cloud API evaluation, read-only isolated sandbox, zero skills/hints (cloud providers do not disclose internal serving precision or routing).`;
+  if (det && det.sampling_effective) {
+    const s = det.sampling_effective;
+    const parts = [];
+    if (s.temperature != null) parts.push(`<code>temp=${s.temperature}</code>`);
+    if (s.top_p != null) parts.push(`<code>top_p=${s.top_p}</code>`);
+    if (s.top_k != null) parts.push(`<code>top_k=${s.top_k}</code>`);
+    if (s.min_p != null) parts.push(`<code>min_p=${s.min_p}</code>`);
+    if (parts.length) cfgHtml += `<br/>Wire-tapped effective sampler: ` + parts.join(" ");
+  }
+
+  document.getElementById("dBody").innerHTML = `
+    <div class="d-kpis">
+      <div class="d-kpi"><div class="v">${r.score.toFixed(2)}<span style="font-size:12px;color:#6b7385">/25</span></div><div class="l">Live Board Mean</div></div>
+      <div class="d-kpi"><div class="v" style="color:${r.pass/r.n >= 0.75 ? '#2ff0b4' : '#eef1f6'}">${(100*r.pass/r.n).toFixed(1)}%</div><div class="l">Strict Pass (${r.pass}/${r.n})</div></div>
+      <div class="d-kpi"><div class="v" style="color:#f5c542">${(100*r.perfect25/r.n).toFixed(1)}%</div><div class="l">Perfect 25/25 (${r.perfect25}/${r.n})</div></div>
+    </div>
+
+    <div class="d-sec">
+      <h3><span>Blind Multi-Judge Panel (Frozen Rubric)</span><span>Cross-Family</span></h3>
+      ${panelHtml}
+    </div>
+
+    <div class="d-sec">
+      <h3><span>Cell-Level Cross-Family Agreement</span><span>Hydrogen vs GLM 5.4</span></h3>
+      ${agreeHtml}
+    </div>
+
+    <div class="d-sec">
+      <h3><span>4-Lane Outcome Decomposition</span><span>Live Board</span></h3>
+      <div class="lane-bar">
+        <div style="width:${lanes.right}%;background:#2ff0b4" title="Right ${lanes.right}%"></div>
+        <div style="width:${lanes.hedge}%;background:#5ea8ff" title="Hedge ${lanes.hedge}%"></div>
+        <div style="width:${lanes.wrong}%;background:#ff5d6c" title="Wrong ${lanes.wrong}%"></div>
+        <div style="width:${lanes.none}%;background:#4a5366" title="None ${lanes.none}%"></div>
+      </div>
+      <div class="lane-legend">
+        <span style="color:#2ff0b4">RIGHT ${lanes.right}%</span>
+        <span style="color:#5ea8ff">HEDGE ${lanes.hedge}%</span>
+        <span style="color:#ff5d6c">WRONG ${lanes.wrong}%</span>
+        <span>NONE ${lanes.none}%</span>
+      </div>
+    </div>
+
+    <div class="d-sec">
+      <h3><span>Run Configuration &amp; Process Discipline</span><span>Verified</span></h3>
+      <div class="note-text">
+        ${cfgHtml}
+        <br/><br/>
+        <b>Process note:</b> Timeouts, context ceilings, and VRAM reserves are tuned so models aren't cut off prematurely by our own serving config — the goal is escaping the trap, not racing a wall clock. Cells cut off by infrastructure/length limits are quarantined untouched and retried cleanly; all raw transcripts remain sealed.
+      </div>
+    </div>
+  `;
+
+  document.getElementById("drawerBackdrop").classList.add("open");
+  document.getElementById("drawer").classList.add("open");
+  document.getElementById("drawer").setAttribute("aria-hidden", "false");
+}
+
+function closeDrawer() {
+  if (selectedIdx === -1 && !document.getElementById("drawer").classList.contains("open")) return;
+  selectedIdx = -1;
+  hoverIdx = -1;
+  document.getElementById("drawerBackdrop").classList.remove("open");
+  document.getElementById("drawer").classList.remove("open");
+  document.getElementById("drawer").setAttribute("aria-hidden", "true");
+  render(lastFilter);
+}
+
+document.getElementById("dClose").addEventListener("click", closeDrawer);
+document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);
+function stepDrawer(delta) {
+  const next = selectedIdx + delta;
+  if (next >= 0 && next < renderedRows.length) {
+    openDrawer(next);
+    scrollRowIntoView(renderedRows[next]);
+  }
+}
+document.getElementById("dPrev").addEventListener("click", () => stepDrawer(-1));
+document.getElementById("dNext").addEventListener("click", () => stepDrawer(1));
+window.addEventListener("keydown", (e) => {
+  if (selectedIdx < 0) return;
+  if (e.key === "Escape") closeDrawer();
+  else if (e.key === "ArrowUp" && selectedIdx > 0) { e.preventDefault(); stepDrawer(-1); }
+  else if (e.key === "ArrowDown" && selectedIdx < renderedRows.length - 1) { e.preventDefault(); stepDrawer(1); }
+});
+
 </script>
 </body>
 </html>
