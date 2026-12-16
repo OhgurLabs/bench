@@ -1,7 +1,7 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-16T17:25:47.981836+00:00",
-  "count": 44,
+  "updated_at": "2026-12-16T18:42:40.394650+00:00",
+  "count": 45,
   "entries": {
     "Gemini 4 Neon||high": {
       "name": "Gemini 4 Neon",
@@ -1109,6 +1109,67 @@
         "glm_only_pass": 6,
         "flips": 6,
         "kappa_pass": 0.437,
+        "kappa_unanimous": false
+      },
+      "sampling_effective": null
+    },
+    "Qwen3.8 27B UD-Q4_K_XL||xhigh": {
+      "name": "Qwen3.8 27B UD-Q4_K_XL",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 16.02,
+      "pass_ge20": 7,
+      "pass_pct": 17.5,
+      "perfect_25": 1,
+      "perfect_25_pct": 2.5,
+      "wilson_95": [
+        8.7,
+        31.9
+      ],
+      "lanes": {
+        "right": 17.5,
+        "hedge": 42.5,
+        "wrong": 40.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 16.02,
+          "median": 15.0,
+          "pass_ge20": 7,
+          "pass_pct": 17.5,
+          "perfect_25": 1,
+          "perfect_25_pct": 2.5,
+          "wilson_95": [
+            8.7,
+            31.9
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 15.95,
+          "median": 16.0,
+          "pass_ge20": 7,
+          "pass_pct": 17.5,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            8.7,
+            31.9
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.47,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": 1.0,
         "kappa_unanimous": false
       },
       "sampling_effective": null

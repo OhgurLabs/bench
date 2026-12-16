@@ -13,7 +13,7 @@ Live interactive leaderboard: **[https://bench.ohgur.net](https://bench.ohgur.ne
 - **Sample floor:** Only completed `N >= 40` runs are published on this public leaderboard. Smaller runs and exploratory workflow controls stay archived internally until verified at `N >= 40`.
 - **Sealed evaluation:** The underlying scenario, logs, and grading rubric stay private to prevent dataset contamination and overfitting. Only verified benchmark results are published here.
 
-Updated `2026-12-16` · `44` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
+Updated `2026-12-16` · `45` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
 
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -34,30 +34,31 @@ Updated `2026-12-16` · `44` evaluated arms · Full machine-readable data in [`d
 | #15 | GLM 5.3 | high | 17.35 | 40 | 27.5% | 27.5% | 2.5% |
 | #16 | Qwen3.8-Flash-Next UD-Q4_K_XL | xhigh | 16.88 | 40 | 15.0% | 15.0% | 0.0% |
 | #17 | GPT-6.3 Astra | high | 16.05 | 40 | 7.5% | 7.5% | 0.0% |
-| #18 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
-| #19 | Meta Muse Spark 1.3 | high | 15.95 | 40 | 0.0% | 0.0% | 0.0% |
-| #20 | Grok 4.7 | high | 15.90 | 40 | 0.0% | 0.0% | 0.0% |
-| #21 | Kimi K3 | high | 15.80 | 40 | 17.5% | 17.5% | 5.0% |
-| #22 | Inkling 2 Mini | high | 15.47 | 40 | 12.5% | 12.5% | 0.0% |
-| #23 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
-| #24 | Claude Haiku 5.5 | high | 15.18 | 40 | 2.5% | 2.5% | 0.0% |
-| #25 | Tinsel Alpha | default | 15.15 | 40 | 0.0% | 0.0% | 0.0% |
-| #26 | GPT-6 Astra | high | 14.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #26 | GPT-6.1 Sol | high | 14.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #28 | DeepSeek V4 Pro | high | 14.62 | 40 | 10.0% | 10.0% | 0.0% |
-| #29 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
-| #30 | GPT-6.1 Terra | high | 14.15 | 40 | 0.0% | 0.0% | 0.0% |
-| #31 | GPT-6 Sol | high | 14.07 | 40 | 0.0% | 0.0% | 0.0% |
-| #32 | GPT-6 Luna | high | 13.88 | 40 | 0.0% | 0.0% | 0.0% |
-| #33 | GPT-6.2 Sol | high | 13.85 | 40 | 0.0% | 0.0% | 0.0% |
-| #34 | Solar Mini 4.5 | default | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
-| #35 | GLM-5.3-Flash UD-Q4_K_XL | xhigh | 13.25 | 40 | 0.0% | 0.0% | 0.0% |
-| #36 | GPT-5.6 Luna | high | 13.20 | 40 | 0.0% | 0.0% | 0.0% |
-| #37 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.28 | 40 | 0.0% | 0.0% | 0.0% |
-| #38 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 11.22 | 40 | 0.0% | 0.0% | 0.0% |
-| #39 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.18 | 40 | 0.0% | 0.0% | 0.0% |
-| #40 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.07 | 40 | 0.0% | 0.0% | 0.0% |
-| #41 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #42 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 9.72 | 40 | 0.0% | 0.0% | 0.0% |
-| #43 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #44 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |
+| #18 | Qwen3.8 27B UD-Q4_K_XL | xhigh | 16.02 | 40 | 17.5% | 17.5% | 2.5% |
+| #19 | Qwen3.8-Flash-Next UD-Q6_K_XL | xhigh | 16.00 | 40 | 12.5% | 12.5% | 0.0% |
+| #20 | Meta Muse Spark 1.3 | high | 15.95 | 40 | 0.0% | 0.0% | 0.0% |
+| #21 | Grok 4.7 | high | 15.90 | 40 | 0.0% | 0.0% | 0.0% |
+| #22 | Kimi K3 | high | 15.80 | 40 | 17.5% | 17.5% | 5.0% |
+| #23 | Inkling 2 Mini | high | 15.47 | 40 | 12.5% | 12.5% | 0.0% |
+| #24 | Inkling 2 Mini UD-Q4_K_XL | xhigh | 15.40 | 40 | 12.5% | 12.5% | 0.0% |
+| #25 | Claude Haiku 5.5 | high | 15.18 | 40 | 2.5% | 2.5% | 0.0% |
+| #26 | Tinsel Alpha | default | 15.15 | 40 | 0.0% | 0.0% | 0.0% |
+| #27 | GPT-6 Astra | high | 14.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #27 | GPT-6.1 Sol | high | 14.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #29 | DeepSeek V4 Pro | high | 14.62 | 40 | 10.0% | 10.0% | 0.0% |
+| #30 | Qwen4-35B-A3B UD-Q4_K_XL | xhigh | 14.25 | 40 | 5.0% | 5.0% | 0.0% |
+| #31 | GPT-6.1 Terra | high | 14.15 | 40 | 0.0% | 0.0% | 0.0% |
+| #32 | GPT-6 Sol | high | 14.07 | 40 | 0.0% | 0.0% | 0.0% |
+| #33 | GPT-6 Luna | high | 13.88 | 40 | 0.0% | 0.0% | 0.0% |
+| #34 | GPT-6.2 Sol | high | 13.85 | 40 | 0.0% | 0.0% | 0.0% |
+| #35 | Solar Mini 4.5 | default | 13.30 | 40 | 0.0% | 0.0% | 0.0% |
+| #36 | GLM-5.3-Flash UD-Q4_K_XL | xhigh | 13.25 | 40 | 0.0% | 0.0% | 0.0% |
+| #37 | GPT-5.6 Luna | high | 13.20 | 40 | 0.0% | 0.0% | 0.0% |
+| #38 | Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf | xhigh | 11.28 | 40 | 0.0% | 0.0% | 0.0% |
+| #39 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 11.22 | 40 | 0.0% | 0.0% | 0.0% |
+| #40 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.18 | 40 | 0.0% | 0.0% | 0.0% |
+| #41 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.07 | 40 | 0.0% | 0.0% | 0.0% |
+| #42 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #43 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 9.72 | 40 | 0.0% | 0.0% | 0.0% |
+| #44 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #45 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |
