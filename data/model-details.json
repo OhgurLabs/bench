@@ -1,6 +1,6 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-16T16:50:52.925055+00:00",
+  "updated_at": "2026-12-16T17:25:47.981836+00:00",
   "count": 44,
   "entries": {
     "Gemini 4 Neon||high": {
@@ -2650,10 +2650,31 @@
             8.8
           ]
         },
-        "glm54": null,
+        "glm54": {
+          "n": 40,
+          "mean": 9.75,
+          "median": 10.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
         "opus55": null
       },
-      "agreement": null,
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.82,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
       "sampling_effective": null
     },
     "Ornstein-3.5-9B-Q4_K_M.gguf||xhigh": {
