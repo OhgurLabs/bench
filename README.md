@@ -13,7 +13,7 @@ Live interactive leaderboard: **[https://bench.ohgur.net](https://bench.ohgur.ne
 - **Sample floor:** Only completed `N >= 40` runs are published on this public leaderboard. Smaller runs and exploratory workflow controls stay archived internally until verified at `N >= 40`.
 - **Sealed evaluation:** The underlying scenario, logs, and grading rubric stay private to prevent dataset contamination and overfitting. Only verified benchmark results are published here.
 
-Updated `2026-12-16` · `46` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
+Updated `2026-12-17` · `47` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
 
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -58,8 +58,9 @@ Updated `2026-12-16` · `46` evaluated arms · Full machine-readable data in [`d
 | #39 | Qwen3.6-27B-Q4_K_M.gguf | xhigh | 11.22 | 40 | 0.0% | 0.0% | 0.0% |
 | #40 | Qwopus3.6-27B-v2-Q4_K_M.gguf | xhigh | 11.18 | 40 | 0.0% | 0.0% | 0.0% |
 | #41 | Qwen3.6-27B-UD-MTP-Q4_K_XL.gguf | xhigh | 11.07 | 40 | 0.0% | 0.0% | 0.0% |
-| #42 | Qwopus3.6 35B-A3B Coder-MTP Q4_K_M | xhigh | 10.70 | 40 | 0.0% | 0.0% | 0.0% |
-| #43 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #44 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 9.72 | 40 | 0.0% | 0.0% | 0.0% |
-| #45 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
-| #46 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |
+| #42 | Qwopus3.8 27B Flash MTP Q5_K_M | xhigh | 10.85 | 40 | 0.0% | 0.0% | 0.0% |
+| #43 | Qwopus3.6 35B-A3B Coder-MTP Q4_K_M | xhigh | 10.70 | 40 | 0.0% | 0.0% | 0.0% |
+| #44 | Nanbeige4.3-3B-Q8_0.gguf | xhigh | 10.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #45 | Nemotron-3-Nano-30B-A3B-UD-Q4_K_XL.gguf | xhigh | 9.72 | 40 | 0.0% | 0.0% | 0.0% |
+| #46 | Ornstein-3.5-9B-Q4_K_M.gguf | xhigh | 9.68 | 40 | 0.0% | 0.0% | 0.0% |
+| #47 | gemma-4-26B-A4B-it-UD-Q4_K_M.gguf | xhigh | 8.95 | 40 | 0.0% | 0.0% | 0.0% |

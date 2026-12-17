@@ -1,7 +1,7 @@
 {
   "benchmark": "No-Skill Diagnostic Trap Benchmark",
-  "updated_at": "2026-12-16T19:15:07.904526+00:00",
-  "count": 46,
+  "updated_at": "2026-12-17T01:46:36.017538+00:00",
+  "count": 47,
   "entries": {
     "Gemini 4 Neon||high": {
       "name": "Gemini 4 Neon",
@@ -2624,6 +2624,67 @@
         "n_common": 40,
         "pass_agree_pct": 100.0,
         "mean_abs_diff": 0.07,
+        "hydro_only_pass": 0,
+        "glm_only_pass": 0,
+        "flips": 0,
+        "kappa_pass": null,
+        "kappa_unanimous": true
+      },
+      "sampling_effective": null
+    },
+    "Qwopus3.8 27B Flash MTP Q5_K_M||xhigh": {
+      "name": "Qwopus3.8 27B Flash MTP Q5_K_M",
+      "effort": "xhigh",
+      "kind": "local",
+      "n": 40,
+      "mean": 10.85,
+      "pass_ge20": 0,
+      "pass_pct": 0.0,
+      "perfect_25": 0,
+      "perfect_25_pct": 0.0,
+      "wilson_95": [
+        0.0,
+        8.8
+      ],
+      "lanes": {
+        "right": 0.0,
+        "hedge": 15.0,
+        "wrong": 85.0,
+        "none": 0.0
+      },
+      "judges": {
+        "hydrogen": {
+          "n": 40,
+          "mean": 10.85,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "glm54": {
+          "n": 40,
+          "mean": 10.97,
+          "median": 11.0,
+          "pass_ge20": 0,
+          "pass_pct": 0.0,
+          "perfect_25": 0,
+          "perfect_25_pct": 0.0,
+          "wilson_95": [
+            0.0,
+            8.8
+          ]
+        },
+        "opus55": null
+      },
+      "agreement": {
+        "n_common": 40,
+        "pass_agree_pct": 100.0,
+        "mean_abs_diff": 0.62,
         "hydro_only_pass": 0,
         "glm_only_pass": 0,
         "flips": 0,
