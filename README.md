@@ -13,7 +13,7 @@ Live interactive leaderboard: **[https://bench.ohgur.net](https://bench.ohgur.ne
 - **Sample floor:** Only completed `N >= 40` runs are published on this public leaderboard. Smaller runs and exploratory workflow controls stay archived internally until verified at `N >= 40`.
 - **Sealed evaluation:** The underlying scenario, logs, and grading rubric stay private to prevent dataset contamination and overfitting. Only verified benchmark results are published here.
 
-Updated `2026-12-17` · `48` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
+Updated `2026-12-18` · `48` evaluated arms · Full machine-readable data in [`data/diagnostic-trap-results.json`](data/diagnostic-trap-results.json).
 
 | Rank | Model / Arm | Effort | Mean /25 | N | Pass Rate | Escapes | 25/25 |
 |---:|---|---|---:|---:|---:|---:|---:|
